@@ -1,5 +1,21 @@
 [
     {
+        "date": "28/11/2628/11/2026",
+        "board": "Greater Chennai Corporation",
+        "title": "Greater Chennai Corporation Vacancy 2026 - 174 Medical Officer, MPHW and More PostsGreater Chennai Corporation Vacancy 2026",
+        "qualification": "10th / 12th mark sheets; MBBS all semester mark sheets; registration certificate issued by Tamil Nadu Medical Council/NMC; if MBBS is from a foreign university, the Foreign Medical Graduate Examination mark sheet issued by National Board of Examinations (NBE)",
+        "last_date": "MBBS, 12TH, 10TH, 8TH",
+        "total_posts": "174",
+        "salary": "Rs. 63,000",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Candidates will be selected based on the scoring criteria described in the Government Orders for selection of Human Resource for Urban Health and Wellness Centres. Screening is based on the documents submitted with the application. The notice does not mention a written test or an interview date.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.chennaicorporation.gov.in",
+        "official_notification": "https://chennaicorporation.gov.in/gcc/pdf/uhwc.pdf"
+    },
+    {
         "date": "27/11/2627/11/2026",
         "board": "BHEL",
         "title": "Graduate Apprentice – Mechanical, Production, Electrical & Electronics, Electronics & Communication, Civil, Computer Science, Information Technology, Accountant - B.Com, Assistant (HR) - B.Sc or B.A",
@@ -574,21 +590,5 @@
         "syllabus": "Not Available",
         "official_website": "https://www.nlcindia.in/",
         "official_notification": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/96733"
-    },
-    {
-        "date": "29/10/2629/10/2026",
-        "board": "TNPDCL",
-        "title": "TNPDCL Vacancy 2026 - 500 Diploma (Technician) Apprentice PostsTNPDCL Diploma (Technician) Apprentice Vacancy 2026",
-        "qualification": "Diploma (Technician) Apprentice – 500 Posts",
-        "last_date": "Diploma",
-        "total_posts": "500",
-        "salary": "Rs.10900/-",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Shortlisting:BOAT (SR) draws up a shortlist from the online application data. It is based on your percentage of marks in the basic qualification for your discipline. || Intimation:Shortlisted candidates are told by email, at the email address they registered on the portal. || Certificate verification:Shortlisted candidates must attend certificate verification at the TNPDCL office. || The shortlist goes up on nats.education.gov.in . To find it, go to the bottom of the home page, then Regional Events, then BOAT (Southern Region), then Apprenticeship News. The notice asks students to check there every day.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.tnpdcl.org/",
-        "official_notification": "https://nats.education.gov.in/uploads/events/sr/TNPDCL%20NOTIFICATION%202026-27%20-%20Web%20publish.pdf"
     }
 ]
