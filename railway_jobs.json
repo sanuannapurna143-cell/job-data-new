@@ -1,6 +1,70 @@
 [
     {
         "date": "04/12/2026",
+        "board": "BMRCL",
+        "title": "Legal Advisor/ Consultant (Law); General Manager (Law); Deputy General Manager (Law)",
+        "qualification": "LLB",
+        "last_date": "05-01-2027",
+        "total_posts": "3",
+        "salary": "As determined by BMRCL",
+        "age_limit": "Varies by post",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.bmrc.co.in",
+        "official_notification": "https://www.bmrc.co.in"
+    },
+    {
+        "date": "04/12/2026",
+        "board": "RailTel",
+        "title": "Technical Consultant (E3 Level) for IT Infrastructure & Network Operations     – 1 Posts",
+        "qualification": "Retired / resigned IT officers of Railways or other Govt. departments with minimum 25 years of experience in Government IT Infrastructure and Network Operations",
+        "last_date": "03-01-2027",
+        "total_posts": "Vacancy Notice No. 21/2026 (No. RCIL-CO0HR/4/2025, Comp No. 52850)",
+        "salary": "Not Available",
+        "age_limit": "The officer should be below 64 years on the closing date of receipt of application. The cut-off date for age and eligibility is reckoned as on the closing date of the vacancy notice. The notice does not mention any age relaxation.",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.railtel.in",
+        "official_notification": "Not Available"
+    },
+    {
+        "date": "04/12/2026",
+        "board": "CRIS",
+        "title": "Executive/RFID     – 1 Posts",
+        "qualification": "Diploma or equivalent",
+        "last_date": "31-12-2026",
+        "total_posts": "Vacancy Notice No. 72/2026",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.cris.org.in",
+        "official_notification": "https://cris.org.in/PDF/Non_Gazetted/document%20-%20RFID_merged.pdf"
+    },
+    {
+        "date": "04/12/2026",
+        "board": "DFCCIL",
+        "title": "AGM (Security)",
+        "qualification": "Officers of Group 'A' IRPFS of Indian Railway. Central/State Govt. officers in analogous grade (Level-13A) in the relevant discipline, or in Selection Grade (Level-13) with minimum 12 years in Group A in the relevant discipline, or in Rs. 90000-240000 (IDA) (E6) with four years' service in the grade.",
+        "last_date": "03-01-2027",
+        "total_posts": "4 December 2026",
+        "salary": "Not Available",
+        "age_limit": "Maximum 55 years (as on closing date of vacancy notice)",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Offline",
+        "syllabus": "Not Available",
+        "official_website": "http://dfccil.gov.in/dfccil_app/Careers",
+        "official_notification": "https://dfccil.com/upload/VN_46_2026_041226_8FIQ.pdf"
+    },
+    {
+        "date": "04/12/2026",
         "board": "DFCCIL",
         "title": "Junior Executive, Junior Manager      – 9 Posts",
         "qualification": "Graduate",
@@ -253,7 +317,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#9ccffdf2f8f9f9ecb2f7fde9f0dceef5e8f9efb2fff3f1"
+        "official_notification": "/cdn-cgi/l/email-protection#4417252a202121346a2f25312804362d3021376a272b29"
     },
     {
         "date": "01/12/2026",
@@ -365,7 +429,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://chennaimetrorail.org/",
-        "official_notification": "/cdn-cgi/l/email-protection#caa2b88aa9a7b8a6e4a3a4"
+        "official_notification": "/cdn-cgi/l/email-protection#e8809aa88b859a84c68186"
     },
     {
         "date": "27/11/2026",
@@ -541,7 +605,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#384a5d5b4c4c784a514c5d4b165b5755"
+        "official_notification": "/cdn-cgi/l/email-protection#285a4d4b5c5c685a415c4d5b064b4745"
     },
     {
         "date": "20/11/2026",
@@ -738,22 +802,6 @@
     {
         "date": "13/11/2026",
         "board": "CRIS",
-        "title": "Assistant Manager/AIMS     – 7 Posts",
-        "qualification": "Railway employees in Substantive Pay Level 6 to Level 9 of Accounts Department with experience in IPAS/PRIME/AFRES/WAMS/Accounts applications",
-        "last_date": "04-12-2026",
-        "total_posts": "Vacancy Notice No: 71/2026 (File No. CRIS/HQ/DEPT/46/2026-PERS, dated 04.11.2026)",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://cris.org.in",
-        "official_notification": "https://cris.org.in/PDF/Non_Gazetted/document%20-%20AIMS_merged.pdf"
-    },
-    {
-        "date": "13/11/2026",
-        "board": "CRIS",
         "title": "Project Assistant",
         "qualification": "Retired Staff",
         "last_date": "12-12-2026",
@@ -766,22 +814,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.cris.org.in/",
         "official_notification": "Not Available"
-    },
-    {
-        "date": "13/11/2026",
-        "board": "RVNL",
-        "title": "Deputy General Manager     – 1 Posts",
-        "qualification": "Other",
-        "last_date": "04-12-2026",
-        "total_posts": "Vacancy Notice No. 2026/RVNL/66-ELEC",
-        "salary": "Not Available",
-        "age_limit": "Below 56 years",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.rvnl.org",
-        "official_notification": "/cdn-cgi/l/email-protection#327b5c545d7240445c5e1c5d4055"
     },
     {
         "date": "12/11/2026",
@@ -832,38 +864,6 @@
         "official_notification": "Not Available"
     },
     {
-        "date": "06/11/2026",
-        "board": "CRIS",
-        "title": "Project Officer",
-        "qualification": "Retired Staff",
-        "last_date": "04-12-2026",
-        "total_posts": "Vacancy Notice No. 48/2026(R) 61/2026",
-        "salary": "Not Available",
-        "age_limit": "The applicant must not be more than 62 years of age on the closing date (i.e. not retired more than 2 years back). The notice prints no age relaxation. || Candidates should check the official notification for the full eligibility wording for the Project Officer post.",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.cris.org.in",
-        "official_notification": "https://cris.org.in/PDF/Project_Officers/VC%2048%202026%20R%2061%202026.pdf"
-    },
-    {
-        "date": "06/11/2026",
-        "board": "RRC Central Railway",
-        "title": "Theatre Actor (Male), Harmonium Player",
-        "qualification": "12th (+2 stage) or equivalent from a recognised board with at least 50% aggregate marks. The 50% condition does not apply to SC/ST/Ex-Servicemen/PwBD candidates or to candidates with a qualification higher than 12th; OR || Matriculation from a recognised board and Course Completed Act Apprenticeship; OR || Matriculation from a recognised board and ITI approved by NCVT/SCVT. || Persons appointed as Clerk-cum-Typist must pass a typing test at 30 words per minute in English or 25 words per minute in Hindi within two years of appointment; their appointment stays temporary until then.",
-        "last_date": "04-12-2026",
-        "total_posts": "2",
-        "salary": "Not Available",
-        "age_limit": "The age limit is 18 to 30 years (for Unreserved), counted as on 01/01/2027. Date of birth must fall between the dates below, both days included.",
-        "application_fee": "The fee is paid through the payment gateway integrated with the online application, by debit card, credit card or internet banking; bank transaction charges are borne by the candidate. Ineligible candidates who still apply will not get a refund, and the fee is not refunded if the vacancies are cancelled. Minority candidates (Muslim, Christian, Sikh, Buddhist and Zoroastrian (Parsi)) claiming exemption or refund must give the self-declaration in Annexure 'A' and an affidavit on non-judicial stamp paper at document verification. Economically Backward Class candidates (annual family income below Rs. 50,000) must produce an income certificate in the prescribed proforma from an authorised authority (District Magistrate or revenue officer up to Tahsildar, sitting MPs, Union Ministers, or a BPL card/IZZAT MST certificate) at document verification.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://rrccr.com",
-        "official_notification": "https://rrccr.com"
-    },
-    {
         "date": "05/11/2026",
         "board": "RRC NR",
         "title": "Drama Artist (Male/Female) for Acting, Classical Kathak Dancer for Dance",
@@ -912,22 +912,6 @@
         "official_notification": "Not Available"
     },
     {
-        "date": "05/11/2026",
-        "board": "RRB",
-        "title": "Chief Law Assistant, Public Prosecutor, Senior Publicity Inspector, Junior Translator, Staff and Welfare Inspector, Scientific Assistant and Lab Assistant",
-        "qualification": "University Degree in Law with 3 Years Standing Practice as a Pleader at Bar. Serving Railway Law Graduates with at Least 5 Years of Railway Service May Also Qualify Under the Notified Provision.",
-        "last_date": "04-12-2026",
-        "total_posts": "191",
-        "salary": "The initial basic pay ranges from Rs. 19,900 to Rs. 44,900 under the 7th Central Pay Commission, depending on the post and pay level.",
-        "age_limit": "The minimum age is 18 years for all seven categories. The upper age limit varies between 30 and 40 years, calculated as on 1 January 2027 .",
-        "application_fee": "The examination fee is Rs. 500 for most candidates and Rs. 250 for the eligible concession categories .",
-        "selection_process": "The recruitment involves a single-stage Computer Based Test (CBT) , followed by a Translation Test for Junior Translator candidates, where applicable, and subsequent Document Verification and Medical Examination. || Computer Based Test:Eligible candidates appear for the prescribed objective examination. || Translation Test:Junior Translator (Hindi) candidates shortlisted from CBT must qualify in the translation test. || Document Verification:Candidates are shortlisted according to merit, vacancy availability and applicable reservation rules. || Medical Examination:Candidates must meet the medical standards applicable to their selected post. || Final Empanelment:Subject to merit, qualifications, medical fitness and successful verification. || RRBs reserve the right to conduct additional recruitment stages where necessary under the notification.",
-        "apply_mode": "Online",
-        "syllabus": "Post Official Syllabus Annexure",
-        "official_website": "https://rrb.indianrailways.gov.in/",
-        "official_notification": "https://www.rrbapply.gov.in/#/auth/home"
-    },
-    {
         "date": "03/11/2026",
         "board": "CRS",
         "title": "Sr. Inspector (Technical)",
@@ -942,21 +926,5 @@
         "syllabus": "Not Available",
         "official_website": "https://www.civilaviation.gov.in/tenders-notices/recruitment",
         "official_notification": "https://www.civilaviation.gov.in/sites/default/files/2026-11/request-to-upload-for-vacancy-circular-letter.pdf"
-    },
-    {
-        "date": "31/10/2026",
-        "board": "Central Railway",
-        "title": "Theatre Actor (Male), Harmonium Player",
-        "qualification": "As given in the notification",
-        "last_date": "04-12-2026",
-        "total_posts": "2",
-        "salary": "5200-20200",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://cr.indianrailways.gov.in/",
-        "official_notification": "https://img2.freejobalert.com/news/2026/10/741258-6ae575d3b4b6723772444.pdf"
     }
 ]

@@ -1,5 +1,21 @@
 [
     {
+        "date": "04/12/2604/12/2026",
+        "board": "PILBS",
+        "title": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
+        "qualification": "Candidates should have the requisite qualifications and experience on the date of interview. Wherever DNB is mentioned, it must be from a recognized institute as per NMC norms. The qualifications below are given for the department and post combinations that have vacancies.",
+        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
+        "total_posts": "Rs. 2,95,000/- per month (gross)",
+        "salary": "As per Punjab Govt. rates fixed by the Labour Commissioner order, Punjab",
+        "age_limit": "The notice prints only upper age limits and gives no age relaxation and no date for counting age. || The notice does not mention a separate age limit for the Emergency Medical Officer post.",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://pilbs.punjab.gov.in",
+        "official_notification": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf"
+    },
+    {
         "date": "03/12/2603/12/2026",
         "board": "GMC",
         "title": "GMC Vacancy 2026 - 49 Senior Resident PostsGMC Senior Resident Vacancy 2026",
@@ -16,22 +32,6 @@
         "official_notification": "http://gmc.edu.in"
     },
     {
-        "date": "02/12/2602/12/2026",
-        "board": "PILBS",
-        "title": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
-        "qualification": "Candidates should have the requisite qualifications and experience on the date of interview. Wherever DNB is mentioned, it must be from a recognized institute as per NMC norms. The qualifications below are given for the department and post combinations that have vacancies.",
-        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
-        "total_posts": "Rs. 2,95,000/- per month (gross)",
-        "salary": "As per Punjab Govt. rates fixed by the Labour Commissioner order, Punjab",
-        "age_limit": "The notice prints only upper age limits and gives no age relaxation and no date for counting age. || The notice does not mention a separate age limit for the Emergency Medical Officer post.",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://pilbs.punjab.gov.in",
-        "official_notification": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf"
-    },
-    {
         "date": "01/12/2601/12/2026",
         "board": "PSPCL",
         "title": "Lineman Apprentice",
@@ -46,21 +46,5 @@
         "syllabus": "Technical Trade CTS syllabus for Electrician and Wireman trades",
         "official_website": "https://www.pspcl.in/",
         "official_notification": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf"
-    },
-    {
-        "date": "09/11/2609/11/2026",
-        "board": "MBSPSU",
-        "title": "Professor, Associate Professor, Assistant Professor, Lecturer, Sports Trainer, Yoga Trainer, Dietician, Physiotherapist, Librarian, Technical Assistant, Accounts Assistant, Clerk and Others",
-        "qualification": "Candidates must possess a graduate degree in any discipline along with the prescribed Sports Coaching qualification from a recognized institution such as SAI, NIS or another approved sports university or institute. || The notice also requires relevant coaching experience and participation or achievement in recognized sporting competitions. || Important: The candidate's sports specialization must match the discipline or game for which the trainer is being recruited.",
-        "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
-        "total_posts": "Click Here",
-        "salary": "Selected candidates will receive pay according to the applicable 7th CPC Pay Matrix adopted by the Government of Punjab .",
-        "age_limit": "The advertisement provides separate age provisions for teaching and non-teaching recruitment.",
-        "application_fee": "The application fee is Rs. 2,000 for General category candidates and Rs. 1,500 for eligible SC, ST, BC, EWS, Ex-Servicemen and Persons with Disabilities candidates . Both amounts include GST. || Payment Mode: Online payment through the official recruitment portal. || Last Date for Fee Payment: 4 December 2026. || The fee is non-refundable. Candidates applying for different posts or the same designation at different campuses must submit separate applications and pay separate fees. || Concession and reservation benefits are subject to the eligibility and Punjab domicile provisions in the advertisement.",
-        "selection_process": "The selection process depends on whether the candidate is applying for a teaching, administrative, technical or Group-C post.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.mbspsu.ac.in/",
-        "official_notification": "https://mbspsu.ac.in/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7"
     }
 ]

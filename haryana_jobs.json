@@ -1,5 +1,21 @@
 [
     {
+        "date": "04/12/2604/12/2026",
+        "board": "IOCL",
+        "title": "Trade Apprentice and Technician Apprentice",
+        "qualification": "Only regular full-time ITI Fitter courses recognized by NCVET or SCVT will be accepted. || Diploma and graduation qualifications must be obtained through regular full-time courses from recognized institutions. || Candidates possessing an eligible Engineering Diploma obtained through a recognized lateral entry scheme after Class 12 Science or ITI can also apply. || Lateral entry candidates must meet the prescribed minimum aggregate percentage based on all semesters of their Diploma course. || Diploma, ITI and graduation qualifications in branches or subjects other than those specifically prescribed will not be accepted. || Qualifications obtained through distance education, correspondence or part-time study are not eligible.",
+        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
+        "total_posts": "324",
+        "salary": "Selected Trade and Technician Apprentices will receive a monthly stipend according to the Apprentices Act, 1961/1973, Apprentices Rules, 1992, as amended, and applicable IOCL guidelines. The notification does not prescribe a specific rupee amount for each apprenticeship trade.",
+        "age_limit": "SC and OBC (NCL) age relaxation and the additional category-based relaxation for PwBD candidates are subject to the applicable reserved-position conditions specified in the notification. || Date of Birth Proof: Only the Class 10 Matriculation marksheet or certificate issued by the concerned Board of Secondary Education will be accepted as proof of age.",
+        "application_fee": "The official IOCL Panipat Refinery apprenticeship notification does not specify an application fee. Candidates should follow the application instructions available on the official IOCL, NAPS and NATS portals.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.iocl.com/",
+        "official_notification": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
+    },
+    {
         "date": "26/11/2626/11/2026",
         "board": "BEL",
         "title": "Trainee Engineer (Electronics, Mechanical, Electrical)",
@@ -125,6 +141,6 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://hau.ac.in",
-        "official_notification": "/cdn-cgi/l/email-protection#563732203f25392478243516313b373f3a7835393b"
+        "official_notification": "/cdn-cgi/l/email-protection#fd9c998b948e928fd38f9ebd9a909c9491d39e9290"
     }
 ]
