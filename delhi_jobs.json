@@ -1,5 +1,21 @@
 [
     {
+        "date": "05/12/2605/12/2026",
+        "board": "SSC",
+        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "qualification": "Stenographers Grade C – 320 Posts",
+        "last_date": "Any Graduate",
+        "total_posts": "320",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://ssc.gov.in/",
+        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    },
+    {
         "date": "04/12/2604/12/2026",
         "board": "DUSIB",
         "title": "DUSIB Vacancy 2026 - 42 Chief Engineer, Superintending Engineer and More PostsDUSIB Vacancy 2026",
@@ -13,7 +29,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://delhishelterboard.in",
-        "official_notification": "/cdn-cgi/l/email-protection#cbaaafa6a5e5afaea7a3a2b8a3aea7bfaeb98baca6aaa2a7e5a8a4a6"
+        "official_notification": "/cdn-cgi/l/email-protection#2e4f4a4340004a4b4246475d464b425a4b5c6e49434f4742004d4143"
     },
     {
         "date": "04/12/2604/12/2026",
@@ -29,7 +45,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://crpf.mha.gov.in/",
-        "official_notification": "{{VERIFIED_NOTIFICATION_PDF_URL}}"
+        "official_notification": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf"
     },
     {
         "date": "04/12/2604/12/2026",
@@ -366,22 +382,6 @@
         "syllabus": "Official Syllabus - English Click Here",
         "official_website": "https://www.asrb.gov.in/",
         "official_notification": "https://www.asrb.gov.in/"
-    },
-    {
-        "date": "17/11/2617/11/2026",
-        "board": "SSC",
-        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "qualification": "Stenographers Grade C – 320 Posts",
-        "last_date": "Any Graduate",
-        "total_posts": "320",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://ssc.gov.in/",
-        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
     },
     {
         "date": "16/11/2616/11/2026",
