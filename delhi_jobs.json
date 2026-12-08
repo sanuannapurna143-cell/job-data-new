@@ -1,11 +1,11 @@
 [
     {
-        "date": "07/12/2607/12/2026",
+        "date": "08/12/2608/12/2026",
         "board": "LNH",
         "title": "Senior Resident (Anesthesia), Senior Resident (Medical Genetic), Senior Resident (Burn & Plastic) and 12 more",
         "qualification": "Main Casualty (A&E): MBBS with Post Graduate Degree/DNB/Diploma or Post Doctoral Degree or equivalent in Anesthesia/General Medicine/ICU, or 2 years experience in Anesthesia/General Medicine/ICU/A&E (Casualty) of a Govt. Hospital out of 3 years. MCh Neurosurgery/DNB/MS (General Surgery) may be allowed for Neurosurgery; DNB/MS (Anesthesia) may be allowed for Anesthesia A&E (ICU).",
         "last_date": "MBBS, MS/MD, DNB, Diploma",
-        "total_posts": "52",
+        "total_posts": "47",
         "salary": "Pay matrix of leve-11 at (Rs. 67700-208700)",
         "age_limit": "Not Available",
         "application_fee": "Not Available",
@@ -14,6 +14,54 @@
         "syllabus": "Not Available",
         "official_website": "https://health.delhi.gov.in",
         "official_notification": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf"
+    },
+    {
+        "date": "08/12/2608/12/2026",
+        "board": "SSC",
+        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "qualification": "Stenographers Grade C – 320 Posts",
+        "last_date": "Any Graduate",
+        "total_posts": "320",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://ssc.gov.in/",
+        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    },
+    {
+        "date": "08/12/2608/12/2026",
+        "board": "ESIC",
+        "title": "Insurance Medical Officer Grade-II",
+        "qualification": "Recognised MBBS degree and compulsory rotating internship (may be completed before appointment). Name must appear in CMSE-2025 candidate details on UPSC's Pratibha Setu Portal as on 01.02.2027.",
+        "last_date": "MBBS",
+        "total_posts": "871",
+        "salary": "Not Available",
+        "age_limit": "Maximum 35 years (as on 1 August 2025)",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Offline",
+        "syllabus": "Not Available",
+        "official_website": "https://www.esic.gov.in",
+        "official_notification": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf"
+    },
+    {
+        "date": "08/12/2608/12/2026",
+        "board": "BPRD",
+        "title": "BPRD Vacancy 2026 - 98 Stenographer, Staff Nurse and More PostsBPRD Vacancy 2026",
+        "qualification": "The notice invites applications from eligible officers for appointment on deputation basis. The official notification does not specify the minimum educational qualification or the experience for each post. It states that the details of the eligibility criteria for each post may be found on the BPR&D website, www.bprd.nic.in, under Administration >> Recruitment. || The eligibility for final selection on deputation shall be decided as per the Recruitment Rules of the respective posts. Candidates should check the official notification and the Recruitment Rules on the BPR&D website for the discipline-specific eligibility of each post.",
+        "last_date": "Other",
+        "total_posts": "98",
+        "salary": "Level 13",
+        "age_limit": "The maximum age limit for appointment by deputation shall not exceed 56 years as on the closing date of receipt of applications. This limit applies to all the posts in the notice. No minimum age and no age relaxation are printed in the notice.",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://bprd.mha.gov.in/",
+        "official_notification": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf"
     },
     {
         "date": "07/12/2607/12/2026",
@@ -80,22 +128,6 @@
         "official_notification": "https://recruitment.eil.co.in/hrdnew/others/79.pdf"
     },
     {
-        "date": "05/12/2605/12/2026",
-        "board": "SSC",
-        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "qualification": "Stenographers Grade C – 320 Posts",
-        "last_date": "Any Graduate",
-        "total_posts": "320",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://ssc.gov.in/",
-        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
-    },
-    {
         "date": "04/12/2604/12/2026",
         "board": "DUSIB",
         "title": "DUSIB Vacancy 2026 - 42 Chief Engineer, Superintending Engineer and More PostsDUSIB Vacancy 2026",
@@ -109,7 +141,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://delhishelterboard.in",
-        "official_notification": "/cdn-cgi/l/email-protection#eb8a8f8685c58f8e87838298838e879f8e99ab8c868a8287c5888486"
+        "official_notification": "/cdn-cgi/l/email-protection#c0a1a4adaeeea4a5aca8a9b3a8a5acb4a5b280a7ada1a9aceea3afad"
     },
     {
         "date": "04/12/2604/12/2026",
