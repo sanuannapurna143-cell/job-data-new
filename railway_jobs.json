@@ -1,5 +1,53 @@
 [
     {
+        "date": "09/12/2026",
+        "board": "MRVC",
+        "title": "Chief Law Assistant/Law Assistant     – 1 Posts",
+        "qualification": "Law Graduates (LLB) working as Chief Law Assistant or Law Assistant in Railway/Railway PSU",
+        "last_date": "07-01-2027",
+        "total_posts": "Vacancy Notice No. 32/2026 (No. MRVC/E/65/2026)",
+        "salary": "Parent Pay plus Deputation (Duty) Allowance",
+        "age_limit": "Not more than 55 years",
+        "application_fee": "Not Available",
+        "selection_process": "The notice does not give a written test, marks or an interview date.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.mrvc.gov.in",
+        "official_notification": "https://www.mrvc.indianrailways.gov.in"
+    },
+    {
+        "date": "09/12/2026",
+        "board": "RRC Eastern Railway",
+        "title": "Group 'C' Level-4/Level-5; Group 'C' Level-2/Level-3; Erstwhile Group 'D' Level-1",
+        "qualification": "For Level-2/3 and Level-1, the qualification must be from a Govt. recognized Board/Council/Institution, and the minimum educational qualification should be as applicable to the post offered. || For Group-C appointment against Sports Quota in Technician-III, the minimum educational qualification is 10th pass; the training period of such appointees will be regulated by RBE no. 92/2024 as per their educational qualification. || No relaxation in minimum educational qualification is permissible. || Candidates must be declared fit in the prescribed medical standard by the Railway Medical Authority as applicable for the offered posts.",
+        "last_date": "08-01-2027",
+        "total_posts": "60",
+        "salary": "The notification does not mention allowances or the in-hand salary.",
+        "age_limit": "18 to 25 years as on 01.01.2027 (no relaxation)",
+        "application_fee": "The fee is paid online through Internet Banking, Debit or Credit Cards or UPI; service charges are borne by the candidate. || Fee in Cash, Cheque, Money Order, Central Recruitment Fee Stamps or Demand Draft is not accepted, and such applications will be rejected. || Minorities means Muslims, Christians, Sikhs, Buddhists, Jains and Zoroastrians (Parsis). Economically Backward Classes means candidates whose family income is less than Rs. 50,000 per annum. || Candidates in the Rs. 250 group must upload the relevant documents and produce originals at the field trial and DV; for the refund, SC, ST and EBC candidates must upload supporting documents. || Bank account number, account holder's name, IFSC code and other bank details must be given for the refund. A separate fee is payable for each category of post and each sports discipline applied for.",
+        "selection_process": "Field Trial by the Trial Committee (FIT or NOT FIT) || Assessment of sports achievements and educational qualification by the Recruitment Committee || Final Merit List || Medical examination at Railway Hospital || Original documents are checked during Documents Verification on the day of trials. There is no written examination in this recruitment.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.rrcer.org",
+        "official_notification": "https://rrcer.org/Sports%20Notification%202026-27.pdf"
+    },
+    {
+        "date": "09/12/2026",
+        "board": "KRCL",
+        "title": "Chief Electrical Engineer     – 1 Posts",
+        "qualification": "SAG/NFSAG/SG IRSEE officers with 16 years of Group 'A' service, or Electrical wing officers of a Railway PSU (IDA E-8, or E-7 for 5 years)",
+        "last_date": "27-12-2026",
+        "total_posts": "Revised Notification PDF for Chief Electrical Engineer (CEE)",
+        "salary": "Not Available",
+        "age_limit": "Below 57 years as on the date of notification",
+        "application_fee": "Not Available",
+        "selection_process": "Eligible and suitable applicants will be shortlisted on the basis of their eligibility and experience, as specified in the Vacancy Notice, if required. The selection criteria shall be as prescribed in Ministry of Railways, Railway Board's letter No. 2017/E(O)II/41/5 dated 25.05.2017 and letter No. 2018/E(O)II/41/1 dated 07.03.2018.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.konkanrailway.com",
+        "official_notification": "https://konkanrailway.com/sites/default/files/2026-12/CEE%20_%20Notification%20No_%20DE_09_2026.pdf"
+    },
+    {
         "date": "08/12/2026",
         "board": "CRIS",
         "title": "Project Assistant",
@@ -193,22 +241,6 @@
     },
     {
         "date": "02/12/2026",
-        "board": "KRCL",
-        "title": "Chief Electrical Engineer     – 1 Posts",
-        "qualification": "SAG/NFSAG/SG IRSEE officers with 16 years of Group 'A' service, or Electrical wing officers of a Railway PSU (IDA E-8, or E-7 for 5 years)",
-        "last_date": "27-12-2026",
-        "total_posts": "Official notification for Chief Electrical Engineer (CEE)",
-        "salary": "Not Available",
-        "age_limit": "Below 57 years as on the date of notification",
-        "application_fee": "Not Available",
-        "selection_process": "Eligible and suitable applicants will be shortlisted on the basis of their eligibility and experience, as specified in the Vacancy Notice, if required. The selection criteria shall be as prescribed in Ministry of Railways, Railway Board's letter No. 2017/E(O)II/41/5 dated 25.05.2017 and letter No. 2018/E(O)II/41/1 dated 07.03.2018.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.konkanrailway.com",
-        "official_notification": "https://konkanrailway.com/sites/default/files/2026-12/CEE%20_%20Notification%20No_%20DE_09_2026.pdf"
-    },
-    {
-        "date": "02/12/2026",
         "board": "KMRL",
         "title": "Assistant/Chief Assistant (Property Development & Contract Management)",
         "qualification": "Minimum 5 years of post-qualification experience in Business Development Contract Management, of which minimum two years should compulsorily be in Real Estate/Space Selling",
@@ -365,7 +397,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#aefdcfc0cacbcbde80c5cfdbc2eedcc7dacbdd80cdc1c3"
+        "official_notification": "/cdn-cgi/l/email-protection#d487b5bab0b1b1a4fabfb5a1b894a6bda0b1a7fab7bbb9"
     },
     {
         "date": "01/12/2026",
@@ -382,22 +414,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.rvnl.org",
         "official_notification": "https://rvnl.org/RVNL_cms/uploads/careers/71_elec.pdf"
-    },
-    {
-        "date": "01/12/2026",
-        "board": "RRC Eastern Railway",
-        "title": "Group 'C' Level-4/Level-5; Group 'C' Level-2/Level-3; Erstwhile Group 'D' Level-1",
-        "qualification": "For Level-2/3 and Level-1, the qualification must be from a Govt. recognized Board/Council/Institution, and the minimum educational qualification should be as applicable to the post offered. || For Group-C appointment against Sports Quota in Technician-III, the minimum educational qualification is 10th pass; the training period of such appointees will be regulated by RBE no. 92/2024 as per their educational qualification. || No relaxation in minimum educational qualification is permissible. || Candidates must be declared fit in the prescribed medical standard by the Railway Medical Authority as applicable for the offered posts.",
-        "last_date": "08-01-2027",
-        "total_posts": "60",
-        "salary": "The notification does not mention allowances or the in-hand salary.",
-        "age_limit": "18 to 25 years as on 01.01.2027 (no relaxation)",
-        "application_fee": "The fee is paid online through Internet Banking, Debit or Credit Cards or UPI; service charges are borne by the candidate. || Fee in Cash, Cheque, Money Order, Central Recruitment Fee Stamps or Demand Draft is not accepted, and such applications will be rejected. || Minorities means Muslims, Christians, Sikhs, Buddhists, Jains and Zoroastrians (Parsis). Economically Backward Classes means candidates whose family income is less than Rs. 50,000 per annum. || Candidates in the Rs. 250 group must upload the relevant documents and produce originals at the field trial and DV; for the refund, SC, ST and EBC candidates must upload supporting documents. || Bank account number, account holder's name, IFSC code and other bank details must be given for the refund. A separate fee is payable for each category of post and each sports discipline applied for.",
-        "selection_process": "Field Trial by the Trial Committee (FIT or NOT FIT) || Assessment of sports achievements and educational qualification by the Recruitment Committee || Final Merit List || Medical examination at Railway Hospital || Original documents are checked during Documents Verification on the day of trials. There is no written examination in this recruitment.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.rrcer.org",
-        "official_notification": "https://rrcer.org/Sports%20Notification%202026-27.pdf"
     },
     {
         "date": "30/11/2026",
@@ -477,7 +493,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://chennaimetrorail.org/",
-        "official_notification": "/cdn-cgi/l/email-protection#0a62784a69677866246364"
+        "official_notification": "/cdn-cgi/l/email-protection#01697341626c736d2f686f"
     },
     {
         "date": "27/11/2026",
@@ -621,7 +637,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#6d1f080e19192d1f0419081e430e0200"
+        "official_notification": "/cdn-cgi/l/email-protection#84f6e1e7f0f0c4f6edf0e1f7aae7ebe9"
     },
     {
         "date": "20/11/2026",
