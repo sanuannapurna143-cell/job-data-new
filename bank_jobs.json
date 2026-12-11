@@ -1,5 +1,37 @@
 [
     {
+        "date": "10/12/2026",
+        "board": "SBI",
+        "title": "Circle Defence Banking Advisor (CDBA); Circle Advisor (CAPF)",
+        "qualification": "Educational Qualification",
+        "last_date": "31-12-2026",
+        "total_posts": "2",
+        "salary": "CTC of Rs. 24.50 lakhs per annum (as Fixed pay per annum) plus 10 % of Fixed pay as variable pay (per annum on pro-rata basis). Total CTC- Rs. 26.95 Lakhs.",
+        "age_limit": "The maximum age shown is for General category candidates. Reserved category candidates get relaxation in the upper age limit as per Govt. of India guidelines (wherever applicable). || OBC candidates in the 'Creamy Layer' are not entitled to OBC reservation or age relaxation. They should give their category as 'UR' or 'UR (PwBD)'. || OBC candidates must submit a declaration in the prescribed format. It must state that they do not belong to the creamy layer as on the last date of online registration. || OBC candidates called for interview must produce an OBC certificate with the 'non-creamy layer' clause, issued between 01.04.2026 and the date of interview. No extension of time will be given, and the candidature will be cancelled without it. || Only persons with benchmark disabilities (not less than 40% of a specified disability) are eligible for PwBD reservation. The Disability Certificate must be dated on or before the last date of registration. Without a valid certificate, the candidature is liable for cancellation. || Reserved category candidates, including PwBD, for whom no reservation is mentioned may apply against Unreserved vacancies if they meet all the Unreserved criteria. || The experience certificate must state specifically that the candidate has experience in the required field. Candidates should check the official notification for the full eligibility conditions of each post.",
+        "application_fee": "Rs. 750/- for General/EWS/OBC; no fee for SC/ST/PwBD",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://sbi.bank.in/web/careers",
+        "official_notification": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090"
+    },
+    {
+        "date": "10/12/2026",
+        "board": "SBI",
+        "title": "DGM (Incident Response)",
+        "qualification": "B.E / BTech (Computer Science / Computer Science & Engineering / Information Technology / Information Security / Cybersecurity / Electronics / Electronics & Communications / Software Engineering or equivalent degree in above disciplines from a university / Institution / Board recognized by Govt. of India / approved by Govt. Regulatory bodies. || OR MCA || OR M.E./ MTech / MSc in Computer Science / Computer Science & Engineering / Information Technology / Information Security / Cybersecurity / Electronics / Electronics & Communications / Software Engineering or equivalent degree in above disciplines from a university / Institution / Board recognized by Govt. of India / approved by Govt. Regulatory bodies. || The educational qualification prescribed is the minimum. Candidates must possess the qualification and relevant full-time experience as on the specified dates.",
+        "last_date": "31-12-2026",
+        "total_posts": "1 (Unreserved; PwBD (VI) backlog vacancy, horizontal)",
+        "salary": "Not Available",
+        "age_limit": "The age limit is maximum 50 years as on 30.11.2026. This maximum is for Unreserved category candidates. Relaxation in the upper age limit will be available to PwBD-VI category candidates as per Govt. of India guidelines (wherever applicable); candidates seeking age relaxation must submit copies of the necessary certificates at the time of joining.",
+        "application_fee": "₹750 for General/EWS/OBC; no fee for SC/ST/PwBD",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://sbi.bank.in/web/careers",
+        "official_notification": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238"
+    },
+    {
         "date": "09/12/2026",
         "board": "IPPB",
         "title": "Cyber Security Expert",
@@ -110,22 +142,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.rbi.org.in/",
         "official_notification": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF"
-    },
-    {
-        "date": "04/12/2026",
-        "board": "Satara DCCB",
-        "title": "Data Protection Officer     – 1 Posts",
-        "qualification": "Any Graduate, with 10 years' database management and 15 years' financial/banking experience",
-        "last_date": "10-12-2026",
-        "total_posts": "1",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.sataradccb.bank.in",
-        "official_notification": "https://sataradccb.bank.in/wp-content/uploads/2026/12/DPO-Recruitment.pdf"
     },
     {
         "date": "03/12/2026",
@@ -304,22 +320,6 @@
         "official_notification": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf"
     },
     {
-        "date": "23/11/2026",
-        "board": "Akola Janata Commercial Co-Operative Bank",
-        "title": "CA, Banking Law Officer and More     – 9 Posts",
-        "qualification": "Varies by post: LLB or LLM, CA, MBA in Finance, BE/B.Tech and others",
-        "last_date": "10-12-2026",
-        "total_posts": "9",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://akolajanata.bank.in/",
-        "official_notification": "https://akolajanata.bank.in/tender/Bank_Staff_Requirement.pdf"
-    },
-    {
         "date": "21/11/2026",
         "board": "SIDBI",
         "title": "Assistant Manager Grade A and Manager Grade B",
@@ -334,22 +334,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.sidbi.in/",
         "official_notification": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf"
-    },
-    {
-        "date": "20/11/2026",
-        "board": "SBI",
-        "title": "Chief Manager (Data Scientist), Manager (Data Scientist), Deputy Manager (Data Scientist)",
-        "qualification": "B.E. / B.Tech / M.Tech in Computer Science / IT /Electronics / Electrical & Electronics / Electronics & Communication/Data Science/ AI & ML or equivalent degree in above disciplines/ M Sc Data Science / M Sc (Statistics/Computer Science)/MA (Statistics)/M Stat /MCA from recognized University/ Institution. || Minimum 60% marks or equivalent grade in both Graduation / Post Graduation. || The prescribed qualification is the minimum. If a degree certificate does not show the specialisation, the candidate must produce a certificate from the university or college mentioning it.",
-        "last_date": "10-12-2026",
-        "total_posts": "20",
-        "salary": "102300-2980/4-114220-3360/2-120940",
-        "age_limit": "The maximum age shown is for Unreserved category candidates. Relaxation in the upper age limit (wherever applicable): || Cumulative age relaxation is not available. OBC candidates in the creamy layer are not entitled to OBC reservation or age relaxation and must apply as UR or UR (PwBD). PwBD reservation is only for persons with not less than 40% of a specified disability, with a disability certificate dated on or before the last date of registration. || Candidates should check the official notification for the full eligibility details of each post.",
-        "application_fee": "The fee is non-refundable and cannot be adjusted for any other examination or selection. Transaction charges are borne by the candidate.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://sbi.bank.in/web/careers/current-openings",
-        "official_notification": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708"
     },
     {
         "date": "17/11/2026",

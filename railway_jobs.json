@@ -1,6 +1,38 @@
 [
     {
         "date": "10/12/2026",
+        "board": "GMRC",
+        "title": "Chief General Manager / General Manager (Rolling Stock)",
+        "qualification": "Graduate engineering in Electrical/ Mechanical/ Electrical & Electronics/ Electronics & Communication/ Power Electronics/ Instrumentation or equivalent discipline from a Govt. recognized University/ Institute, with 10 years of relevant Rolling Stock experience; total post-qualification experience of 23/20 years for CGM and 20/17 years for GM",
+        "last_date": "25-12-2026",
+        "total_posts": "1",
+        "salary": "Not Available",
+        "age_limit": "Maximum 57 years for applying on contract, 58 years for applying on deputation basis, 62 years for applying on post superannuation basis (as on 10 December 2026)",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "http://www.gujaratmetrorail.com",
+        "official_notification": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-notification-CGM-GM-RS-10122026.pdf"
+    },
+    {
+        "date": "10/12/2026",
+        "board": "DFCCIL",
+        "title": "Tower Wagon Driver     – 2 Posts",
+        "qualification": "Diploma",
+        "last_date": "23-12-2026",
+        "total_posts": "2",
+        "salary": "Not Available",
+        "age_limit": "On the date of the walk-in interview, the age of retired employees should not exceed 64 years, that is, one year of residual age to attain 65 years should remain available on the date of advertisement. Re-employed staff can work up to the maximum age limit of 65 years. Preference will be given to retired employees from Indian Railways with good health.",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://dfccil.com",
+        "official_notification": "https://dfccil.com/upload/Advt-no-31_2026_6BJ2.pdf"
+    },
+    {
+        "date": "10/12/2026",
         "board": "IRCTC",
         "title": "Consultant (Rajbhasha)",
         "qualification": "The official notification does not specify the minimum educational qualification, though it asks applicants to attach certificates of their educational qualification and experience. Candidates should check the official notification for the full eligibility conditions of the post.",
@@ -385,22 +417,6 @@
     },
     {
         "date": "01/12/2026",
-        "board": "RITES",
-        "title": "Senior Expert (Team Leader); Expert (Quantity Surveyor)",
-        "qualification": "Bachelor's degree in civil engineering & M. Tech. in (Civil) Engineering from a recognized institution.",
-        "last_date": "10-12-2026",
-        "total_posts": "2",
-        "salary": "Not Available",
-        "age_limit": "The age limit for both posts is maximum 63 years as on 31.12.2026. The notice does not mention any age relaxation.",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#4013212e242525306e2b21352c0032293425336e232f2d"
-    },
-    {
-        "date": "01/12/2026",
         "board": "RVNL",
         "title": "Additional General Manager (Electrical)     – 1 Posts",
         "qualification": "Graduate",
@@ -493,7 +509,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://chennaimetrorail.org/",
-        "official_notification": "/cdn-cgi/l/email-protection#30584270535d425c1e595e"
+        "official_notification": "/cdn-cgi/l/email-protection#96fee4d6f5fbe4fab8fff8"
     },
     {
         "date": "27/11/2026",
@@ -526,22 +542,6 @@
         "syllabus": "Not Available",
         "official_website": "Not Available",
         "official_notification": "https://careers.chennaimetrorail.org/"
-    },
-    {
-        "date": "27/11/2026",
-        "board": "UPMRC",
-        "title": "Project Director     – 1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "10-12-2026",
-        "total_posts": "10 December 2026 (30 days from the date of notification of vacancy)",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Eligible candidates will be called for an interview at Lucknow. Selection is based on Interview basis. The Uttar Pradesh Metro Rail Corporation Limited reserves the right to shortlist candidates for interview.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://upmetrorail.com/",
-        "official_notification": "https://upmrcl-media.s3.amazonaws.com/media/documents/Notification-Project_Director_rotated_YZ0HoAu.pdf"
     },
     {
         "date": "26/11/2026",
@@ -637,7 +637,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#e89a8d8b9c9ca89a819c8d9bc68b8785"
+        "official_notification": "/cdn-cgi/l/email-protection#75071016010135071c0110065b161a18"
     },
     {
         "date": "20/11/2026",
