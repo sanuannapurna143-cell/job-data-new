@@ -1,6 +1,22 @@
 [
     {
         "date": "14/12/2614/12/2026",
+        "board": "TNRD Chengalpattu",
+        "title": "Village Panchayat Secretary",
+        "qualification": "Village Panchayat Secretary – 73 Posts",
+        "last_date": "10TH",
+        "total_posts": "Official notice with vacancy and corrigendum details",
+        "salary": "Level 2 (15900-58500)",
+        "age_limit": "Ex-servicemen who have already been selected for any other government post cannot get the above age concession.",
+        "application_fee": "Rs.100/- (General, BC, MBC); Rs.50/- (SC, ST, Differently Abled)",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.tnrd.tn.gov.in",
+        "official_notification": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf"
+    },
+    {
+        "date": "14/12/2614/12/2026",
         "board": "Chengalpattu DHS",
         "title": "Chengalpattu DHS Vacancy 2026 - 113 DEO, Lab Technician and More PostsChengalpattu DHS Vacancy 2026",
         "qualification": "Theatre Assistant Paramedical Certificate Course (or an equivalent 3-month to 1-year OT Technician / Theatre Assistant certificate or diploma from a recognized institution)",
@@ -654,21 +670,5 @@
         "syllabus": "Not Available",
         "official_website": "https://esic.gov.in",
         "official_notification": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Full_Time_Specialist_Part_Time_Specialist_Senior_Resident_at_ESIC_Hospital_Tirunelveli_1795013583.pdf"
-    },
-    {
-        "date": "05/11/2605/11/2026",
-        "board": "NLC India",
-        "title": "Graduate Executive Trainee (GET)",
-        "qualification": "Qualifications must have been obtained from Indian universities or institutions recognized by UGC, AICTE or the appropriate statutory authority. || Important: Degrees regarded as equivalent, or degrees combining branches other than those specifically notified, will not be accepted merely on the basis of claimed equivalence.",
-        "last_date": "B.Tech/B.E, Graduate",
-        "total_posts": "143",
-        "salary": "Graduate Executive Trainees will be inducted in E-2 Grade with a basic pay of Rs. 50,000 per month during their one-year training period. The approximate annual CTC is Rs. 14.50 lakh .",
-        "age_limit": "The upper age limit for the Graduate Executive Trainee recruitment is 30 years for UR/EWS, 33 years for OBC-NCL and 35 years for SC/ST candidates as on 1 November 2026.",
-        "application_fee": "The application fee is Rs. 854 for UR, EWS and OBC-NCL candidates and Rs. 354 for SC, ST, PwBD and Ex-Servicemen candidates .",
-        "selection_process": "The selection process consists of GATE 2025 score evaluation carrying 80 marks and a Personal Interview carrying 20 marks , for a total of 100 marks.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.nlcindia.in/",
-        "official_notification": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/96733"
     }
 ]
