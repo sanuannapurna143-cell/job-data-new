@@ -1,5 +1,21 @@
 [
     {
+        "date": "15/12/2615/12/2026",
+        "board": "DMU",
+        "title": "Laboratory Assistant, LDC, Laboratory Attendant and 2 more",
+        "qualification": "Details available in the application form and terms & conditions document on the university website.",
+        "last_date": "-",
+        "total_posts": "46",
+        "salary": "13,200 (440/day)",
+        "age_limit": "Not Available",
+        "application_fee": "Payment mode: Online through the link given on the University website.",
+        "selection_process": "Not Available",
+        "apply_mode": "Offline",
+        "syllabus": "Not Available",
+        "official_website": "https://www.dmu.ac.in",
+        "official_notification": "https://dmu.ac.in/storage/pdfs/cpTDdUoPbgwaxB3TagcUv3ThTUrD0jhCPaOpZIMd.pdf"
+    },
+    {
         "date": "11/12/2611/12/2026",
         "board": "Manipur SSC",
         "title": "Special Primary Teacher",
@@ -14,21 +30,5 @@
         "syllabus": "Not Available",
         "official_website": "https://manipurssc.mn.gov.in/",
         "official_notification": "https://manipurssc.mn.gov.in/PDF/SPT1.PDF"
-    },
-    {
-        "date": "07/12/2607/12/2026",
-        "board": "RIMS",
-        "title": "RIMS Vacancy 2026 - 48 Junior Residents PostsRIMS Junior Residents Vacancy 2026",
-        "qualification": "For foreign medical graduates, candidates who have completed 1 year after the National Board Examination (NBE), if the internship was done earlier, will not be considered. Candidates should check the official notification for any further eligibility details.",
-        "last_date": "MBBS",
-        "total_posts": "48",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "http://www.rims.edu.in/",
-        "official_notification": "http://www.rims.edu.in/"
     }
 ]
