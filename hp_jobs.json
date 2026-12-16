@@ -1,5 +1,37 @@
 [
     {
+        "date": "16/12/2616/12/2026",
+        "board": "HPRCA",
+        "title": "Sub Fire Officer (Job Trainee), Fireman (Job Trainee)",
+        "qualification": "Member of Himachal Home Guards OR ex-serviceman; Passed at least 10+2 standard examination from a recognized board or its equivalent OR Army 1st Class Certificate; Qualified the basic training course of Himachal Home Guards and the Elementary Fire Course conducted by the H.P. Fire Service Department; Minimum Physical Standard: Height 165 cm, Chest 80 cm (with expansion upto 85 cms), Weight 52 kg, Eyesight 6/6 without glasses; Physical efficiency: 100 meters race with 50 kg sand bag in 1 minute; Climbing of rope up to 12 feet",
+        "last_date": "12TH, B.Tech/B.E",
+        "total_posts": "232",
+        "salary": "Consolidated fixed amount Rs. 22,860",
+        "age_limit": "18 to 45 years (as on 1 January 2026)",
+        "application_fee": "Payment mode: Online Payment Gateway using Credit Card/Debit Card/Net Banking.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://hprca.hp.gov.in",
+        "official_notification": "https://hprca.hp.gov.in/advertisements"
+    },
+    {
+        "date": "16/12/2616/12/2026",
+        "board": "SJVN",
+        "title": "Graduate, Technician (Diploma) and Technician (ITI) Apprentice",
+        "qualification": "Graduate Apprentice:Full-time four-year Bachelor's Degree in Engineering in the relevant discipline from an institute or university recognized by AICTE. || Technician (Diploma) Apprentice:Full-time three-year Polytechnic Diploma in Engineering in the relevant discipline from an institute or university recognized by AICTE or the State Board of Technical Education. || Technician (ITI) Apprentice:Matriculation (Class 10) with a regular full-time ITI course in the respective trade recognized by NCVT or SCVT.",
+        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
+        "total_posts": "100",
+        "salary": "Selected candidates will receive a monthly stipend according to their apprenticeship category.",
+        "age_limit": "The minimum age limit is 18 years and the maximum age limit is 30 years as on the closing date of the advertisement. Applicable age relaxation will be provided to eligible reserved-category candidates.",
+        "application_fee": "The application fee of Rs. 100 is payable through the online e-recruitment portal. The fee once paid will not be refunded under any circumstances.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.sjvn.nic.in/",
+        "official_notification": "https://www.sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship_0.pdf"
+    },
+    {
         "date": "07/12/2607/12/2026",
         "board": "HPSEBL",
         "title": "Apprentice",
@@ -30,21 +62,5 @@
         "syllabus": "Not Available",
         "official_website": "https://aiimsbilaspur.edu.in",
         "official_notification": "https://forms.gle/DGvRFdBmXoghGqCg7"
-    },
-    {
-        "date": "18/11/2618/11/2026",
-        "board": "SJVN",
-        "title": "SJVN Vacancy 2026 - 100 Apprentice PostsSJVN Apprentice Vacancy 2026",
-        "qualification": "Technician (Diploma) Apprentice applicants must have completed a full-time three-year Polytechnic Diploma in Engineering in the relevant discipline from an institution recognized by AICTE or the State Board of Technical Education.",
-        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
-        "total_posts": "100",
-        "salary": "Selected candidates will receive a fixed monthly stipend during the one-year apprenticeship training period. || Important: These amounts are apprenticeship stipends and should not be represented as salaries for permanent SJVN employment.",
-        "age_limit": "The minimum age for SJVN apprenticeship training is 18 years and the maximum age is 30 years as on the application closing date, 17 December 2026.",
-        "application_fee": "The fee must be paid online on the e-recruitment portal by Debit Card, Credit Card or Internet Banking. Fee once paid will not be refunded under any circumstance.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.sjvn.nic.in/",
-        "official_notification": "https://sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship.pdf"
     }
 ]

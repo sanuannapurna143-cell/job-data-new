@@ -1,5 +1,37 @@
 [
     {
+        "date": "16/12/2026",
+        "board": "SJVN",
+        "title": "Graduate, Technician (Diploma) and Technician (ITI) Apprentice",
+        "qualification": "Graduate Apprentice:Full-time four-year Bachelor's Degree in Engineering in the relevant discipline from an institute or university recognized by AICTE. || Technician (Diploma) Apprentice:Full-time three-year Polytechnic Diploma in Engineering in the relevant discipline from an institute or university recognized by AICTE or the State Board of Technical Education. || Technician (ITI) Apprentice:Matriculation (Class 10) with a regular full-time ITI course in the respective trade recognized by NCVT or SCVT.",
+        "last_date": "28-12-2026",
+        "total_posts": "100",
+        "salary": "Selected candidates will receive a monthly stipend according to their apprenticeship category.",
+        "age_limit": "The minimum age limit is 18 years and the maximum age limit is 30 years as on the closing date of the advertisement. Applicable age relaxation will be provided to eligible reserved-category candidates.",
+        "application_fee": "The application fee of Rs. 100 is payable through the online e-recruitment portal. The fee once paid will not be refunded under any circumstances.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.sjvn.nic.in/",
+        "official_notification": "https://www.sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship_0.pdf"
+    },
+    {
+        "date": "16/12/2026",
+        "board": "Mazagon Dock",
+        "title": "Engineering Graduate Apprentice, General Stream Graduate Apprentice, Diploma Apprentice",
+        "qualification": "Degree in B.B.A., B.Com, B.C.A. & B.S.W. in the relevant discipline, or the equivalent professional body examination listed below",
+        "last_date": "06-01-2027",
+        "total_posts": "200",
+        "salary": "Selected candidates will receive a monthly stipend according to their apprenticeship category. The stipend includes the contribution from Mazagon Dock Shipbuilders Limited and the Government share paid through Direct Benefit Transfer (DBT).",
+        "age_limit": "18 to 27 years as on 01-03-2027",
+        "application_fee": "Free of cost for all categories",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://mazagondock.in",
+        "official_notification": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf"
+    },
+    {
         "date": "14/12/2026",
         "board": "WAPCOS",
         "title": "Field Supervisor, Field Engineer, Team Leader, Technical Expert, Junior Engineer and Other Posts",
@@ -125,7 +157,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://www.rites.com/",
-        "official_notification": "/cdn-cgi/l/email-protection#97e5f2f4e3e3d7e5fee3f2e4b9f4f8fa"
+        "official_notification": "/cdn-cgi/l/email-protection#bdcfd8dec9c9fdcfd4c9d8ce93ded2d0"
     },
     {
         "date": "24/11/2026",
@@ -174,21 +206,5 @@
         "syllabus": "Official Syllabus - English Click Here",
         "official_website": "https://www.asrb.gov.in/",
         "official_notification": "https://www.asrb.gov.in/"
-    },
-    {
-        "date": "18/11/2026",
-        "board": "SJVN",
-        "title": "Apprentice     – 100 Posts",
-        "qualification": "Technician (Diploma) Apprentice applicants must have completed a full-time three-year Polytechnic Diploma in Engineering in the relevant discipline from an institution recognized by AICTE or the State Board of Technical Education.",
-        "last_date": "17-12-2026",
-        "total_posts": "100",
-        "salary": "Selected candidates will receive a fixed monthly stipend during the one-year apprenticeship training period. || Important: These amounts are apprenticeship stipends and should not be represented as salaries for permanent SJVN employment.",
-        "age_limit": "The minimum age for SJVN apprenticeship training is 18 years and the maximum age is 30 years as on the application closing date, 17 December 2026.",
-        "application_fee": "The fee must be paid online on the e-recruitment portal by Debit Card, Credit Card or Internet Banking. Fee once paid will not be refunded under any circumstance.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.sjvn.nic.in/",
-        "official_notification": "https://sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship.pdf"
     }
 ]
