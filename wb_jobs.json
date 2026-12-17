@@ -1,6 +1,54 @@
 [
     {
-        "date": "15/12/2615/12/2026",
+        "date": "17/12/2617/12/2026",
+        "board": "IOCL",
+        "title": "IOCL Vacancy 2026 - 75 Trade Apprentice and Technician Apprentice PostsIOCL Vacancy 2026",
+        "qualification": "The qualification must be a regular full-time course from a recognised Board/University/Institute, with minimum 50% marks in aggregate (45% for SC/ST and PwBD candidates for the seats reserved for them). || Only the Diploma/Graduation/ITI in the branch or subjects listed against the trade is accepted. No claim of an equivalent qualification is entertained. || Diploma holders under the recognised lateral entry scheme (Class XII (Sc.)/ITI admitted in 2nd year of Diploma) are also eligible if they meet the prescribed percentage on the aggregate of all semesters. || Where CGPA/OGPA or letter grade is awarded, the equivalent aggregate percentage must be entered in the online application, with a conversion certificate at Document Verification. || A B.Sc. candidate may apply for only one of code 101 or 103. Candidates applying for more than one trade/discipline are summarily rejected.",
+        "last_date": "B.Sc, Diploma",
+        "total_posts": "75",
+        "salary": "The notice prints no stipend amount. Training may be extended under certain circumstances under Rule 7 of the Apprentices Rules 1992. No HRA or company accommodation is provided. Apprentices selected against codes 101, 103 and 105 get one pair of safety shoes and a helmet, returnable on completion of training, wherever applicable. Leave allowed: || General leave: 32 days at 8 days per quarter, including medical grounds. || Casual leave: 12 days per calendar year (pro-rata). || Holidays observed in the establishment; leave not availed lapses at the end of apprenticeship. || Apprentices are covered under suitable accident insurance and under the Certified Standing Orders applicable to workmen at the establishment. The Corporation has no obligation to offer employment after apprenticeship, and no apprentice can claim a right to it.",
+        "age_limit": "Minimum 18 years, maximum 24 years as on 30-11-2026 (General/EWS)",
+        "application_fee": "Not Available",
+        "selection_process": "Selection is by merit on the percentage of marks in the prescribed qualification, with no written test, followed by Document Verification and a medical fitness check.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "http://www.iocl.com/",
+        "official_notification": "http://www.iocl.com/"
+    },
+    {
+        "date": "17/12/2617/12/2026",
+        "board": "GRSE",
+        "title": "Trade Apprentice, Graduate Apprentice, Technician Apprentice and HR Trainee",
+        "qualification": "Must have passed the All India Trade Test (AITT) under the Craftsmen Training Scheme. || Must possess a National Trade Certificate (NTC) issued by NCVT in the prescribed feeder trade. || Must not have completed, started or registered for apprenticeship training elsewhere under the Apprentices Act. || Registration on the Apprenticeship India portal is mandatory before applying.",
+        "last_date": "Any Graduate, B.Tech/B.E, Diploma, ITI, 10TH, MBA/PGDM",
+        "total_posts": "211",
+        "salary": "Selected candidates will receive a consolidated monthly stipend based on their apprenticeship category, training year and applicable training location. The advertised stipend ranges from Rs.8,200 to Rs.15,000 per month. || Graduate Apprentice Location Note: The eligibility section specifies training at Kolkata-based units, although the stipend table also lists a Ranchi rate. Candidates should confirm the applicable placement with GRSE rather than assume that Graduate Apprentice training is available at Ranchi.",
+        "age_limit": "The age limit for GRSE Apprentice and HR Trainee recruitment is calculated as on 1 December 2026. The maximum age ranges from 20 to 26 years depending on the training category. || For Apprentice categories, candidates must have been born on or before 1 December 2012 to meet the notified minimum age requirement. The dates shown above apply before eligible upper age relaxation.",
+        "application_fee": "No application fee is specified in the official Apprentice or HR Trainee recruitment notifications.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.grse.in/",
+        "official_notification": "https://jobapply.in/grse2026app/Adv-Eng.pdf"
+    },
+    {
+        "date": "17/12/2617/12/2026",
+        "board": "DHFWS Jalpaiguri",
+        "title": "DHFWS Jalpaiguri Vacancy 2026 - 38 Pharmacist, Medical Officer and More PostsDHFWS Jalpaiguri Vacancy 2026",
+        "qualification": "Two years Diploma in Pharmacy (D-Pharma) (ALLOPATHIC) from any institute approved by Pharmacy Council of India (PCI) / AICTE; Registration Certificate issued by West Bengal Pharmacy Council.",
+        "last_date": "BAMS, BHMS, BUMS, D.Pharm",
+        "total_posts": "38",
+        "salary": "32000.00 per month",
+        "age_limit": "The upper age limit is 40 years for every DHFWS Jalpaiguri post, counted as on 01/01/2026, with a minimum of 18 or 21 years for some posts.",
+        "application_fee": "No application fees have to be submitted",
+        "selection_process": "Candidates are ranked on a scale of scoring built from academic marks, with a Computer Test for Public Health Manager (NUHM) and Pharmacist (NUHM), followed by document verification. || The notice states that selection will be made as per government norms. Each post has its own scale of scoring:",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://wbhealth.gov.in",
+        "official_notification": "Not Available"
+    },
+    {
+        "date": "17/12/2617/12/2026",
         "board": "RRC ER",
         "title": "Fitter (Howrah Division), Welder (G&E) (Howrah Division), Mech (MV) (Howrah Division) and 57 more",
         "qualification": "10th class or equivalent (under 10+2 system) with minimum 50% marks in aggregate from a recognised Board, and National Trade Certificate in the notified trade issued by NCVT/SCVT",
@@ -158,21 +206,5 @@
         "syllabus": "Prani Sampad Vikash Sahayak Prasikshan One-Year Certificate Course Syllabus 50",
         "official_website": "https://psc.wb.gov.in/",
         "official_notification": "https://psc.wb.gov.in/notification_announcement.jsp"
-    },
-    {
-        "date": "30/11/2630/11/2026",
-        "board": "GRSE",
-        "title": "Trade Apprentice, Graduate Apprentice, Technician Apprentice and HR Trainee",
-        "qualification": "Full-time Graduation and a two-year full-time MBA / PG Degree / PG Diploma or equivalent qualification in the prescribed HR-related disciplines, with the required marks.",
-        "last_date": "Any Graduate, B.Tech/B.E, Diploma, ITI, 10TH, MBA/PGDM",
-        "total_posts": "211 Posts",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.grse.in/",
-        "official_notification": "https://img2.freejobalert.com/news/2026/11/852369-6b0d16d2bcc5764640524.pdf"
     }
 ]
