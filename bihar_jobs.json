@@ -42,7 +42,7 @@
         "age_limit": "Minimum 30 years and maximum 65 years",
         "application_fee": "Not Available",
         "selection_process": "Not Available",
-        "apply_mode": "Online",
+        "apply_mode": "Walk-in",
         "syllabus": "Not Available",
         "official_website": "https://katihar.nic.in",
         "official_notification": "https://katihar.nic.in"
@@ -141,6 +141,6 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://rohtas.nic.in",
-        "official_notification": "/cdn-cgi/l/email-protection#2b4a4f485b055944435f4a586b454248054245"
+        "official_notification": "/cdn-cgi/l/email-protection#8feeebecffa1fde0e7fbeefccfe1e6eca1e6e1"
     }
 ]
