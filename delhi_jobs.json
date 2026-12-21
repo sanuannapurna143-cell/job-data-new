@@ -1,10 +1,26 @@
 [
     {
-        "date": "20/12/2620/12/2026",
+        "date": "21/12/2621/12/2026",
+        "board": "SSC",
+        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "qualification": "Stenographers Grade C – 320 Posts",
+        "last_date": "Any Graduate",
+        "total_posts": "320",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://ssc.gov.in/",
+        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    },
+    {
+        "date": "21/12/2621/12/2026",
         "board": "LHMC",
         "title": "Senior Resident (Anaesthesia), Senior Resident (Paediatrics), Senior Resident (Neonatology) and 23 more",
         "qualification": "MBBS/BDS with PG Degree (MD/MS/MDS/DNB) in concerned specialty recognized by NMC/DCI; specific PG subjects listed for Emergency Medicine and TB & Respiratory Diseases; three years tenure of post-graduation completed by Assessment/Interview",
-        "last_date": "MBBS, MS/MD, BDS, DNB",
+        "last_date": "BDS, DNB, Master of Dental Surgery, MS/MD",
         "total_posts": "183",
         "salary": "Pay Matrix Level 11 (Rs.67,700 to Rs.2,08,700 )",
         "age_limit": "Varies by post - see the table below",
@@ -241,22 +257,6 @@
     },
     {
         "date": "08/12/2608/12/2026",
-        "board": "SSC",
-        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "qualification": "Stenographers Grade C – 320 Posts",
-        "last_date": "Any Graduate",
-        "total_posts": "320",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://ssc.gov.in/",
-        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
-    },
-    {
-        "date": "08/12/2608/12/2026",
         "board": "ESIC",
         "title": "Insurance Medical Officer Grade-II",
         "qualification": "Recognised MBBS degree and compulsory rotating internship (may be completed before appointment). Name must appear in CMSE-2025 candidate details on UPSC's Pratibha Setu Portal as on 01.02.2027.",
@@ -317,7 +317,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://delhishelterboard.in",
-        "official_notification": "/cdn-cgi/l/email-protection#3352575e5d1d57565f5b5a405b565f47564173545e525a5f1d505c5e"
+        "official_notification": "/cdn-cgi/l/email-protection#5031343d3e7e34353c38392338353c24352210373d31393c7e333f3d"
     },
     {
         "date": "04/12/2604/12/2026",
@@ -334,22 +334,6 @@
         "syllabus": "Not Available",
         "official_website": "https://crpf.mha.gov.in/",
         "official_notification": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf"
-    },
-    {
-        "date": "04/12/2604/12/2026",
-        "board": "IOCL",
-        "title": "Trade Apprentice and Technician Apprentice",
-        "qualification": "Only regular full-time ITI Fitter courses recognized by NCVET or SCVT will be accepted. || Diploma and graduation qualifications must be obtained through regular full-time courses from recognized institutions. || Candidates possessing an eligible Engineering Diploma obtained through a recognized lateral entry scheme after Class 12 Science or ITI can also apply. || Lateral entry candidates must meet the prescribed minimum aggregate percentage based on all semesters of their Diploma course. || Diploma, ITI and graduation qualifications in branches or subjects other than those specifically prescribed will not be accepted. || Qualifications obtained through distance education, correspondence or part-time study are not eligible.",
-        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
-        "total_posts": "324",
-        "salary": "Selected Trade and Technician Apprentices will receive a monthly stipend according to the Apprentices Act, 1961/1973, Apprentices Rules, 1992, as amended, and applicable IOCL guidelines. The notification does not prescribe a specific rupee amount for each apprenticeship trade.",
-        "age_limit": "SC and OBC (NCL) age relaxation and the additional category-based relaxation for PwBD candidates are subject to the applicable reserved-position conditions specified in the notification. || Date of Birth Proof: Only the Class 10 Matriculation marksheet or certificate issued by the concerned Board of Secondary Education will be accepted as proof of age.",
-        "application_fee": "The official IOCL Panipat Refinery apprenticeship notification does not specify an application fee. Candidates should follow the application instructions available on the official IOCL, NAPS and NATS portals.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.iocl.com/",
-        "official_notification": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
     },
     {
         "date": "04/12/2604/12/2026",
@@ -446,22 +430,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.sfio.nic.in",
         "official_notification": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf"
-    },
-    {
-        "date": "24/10/2624/10/2026",
-        "board": "NIA",
-        "title": "Assistant Sub-Inspector, Head Constable & Data Entry Operator",
-        "qualification": "Graduation for ASI, 12th pass for Head Constable, 'O' or 'A' level certificate in IT for Data Entry Operator with required experience.",
-        "last_date": "Any Graduate, 12TH",
-        "total_posts": "111",
-        "salary": "Pay Level-4 (Rs. 25500-81700) to Level-5 (Rs. 29200-92300)",
-        "age_limit": "Assistant Sub-Inspector:Maximum age 56 years. || Head Constable:Maximum age 56 years. || Data Entry Operator:Maximum age 56 years.",
-        "application_fee": "Not Available",
-        "selection_process": "Deputation screening based on bio-data and APAR dossier",
-        "apply_mode": "Offline",
-        "syllabus": "Not Available",
-        "official_website": "https://nia.mha.gov.in/",
-        "official_notification": "https://nia.mha.gov.in/en/secure-pdf/view/59aab6934e369e51881336f64a9205ef"
     },
     {
         "date": "12/10/2612/10/2026",
