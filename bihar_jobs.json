@@ -1,5 +1,21 @@
 [
     {
+        "date": "22/12/2622/12/2026",
+        "board": "AIIMS Patna",
+        "title": "Senior Resident (Non-Academic)",
+        "qualification": "Prescribed postgraduate qualification in the concerned specialty. Candidates with MD in General Medicine or MD in Paediatrics are also eligible.",
+        "last_date": "DM, DNB, M.Ch, MS/MD",
+        "total_posts": "128",
+        "salary": "Candidates selected for Senior Resident (Non-Academic) posts at AIIMS Patna will receive a basic pay of Rs. 67,700 per month under Level 11 of the 7th Central Pay Commission (CPC) Pay Matrix, along with Non-Practising Allowance (NPA) and other admissible allowances. || The Senior Residency programme is full-time and continuous. Private practice in any form during the residency period is prohibited.",
+        "age_limit": "The maximum age limit for applying to AIIMS Patna Senior Resident (Non-Academic) posts is 45 years. Relaxation in the upper age limit is applicable to eligible reserved category candidates as specified in the official notification.",
+        "application_fee": "Rs. 1,500 + Applicable Transaction Charges",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.aiimspatna.edu.in/",
+        "official_notification": "https://api.aiimspatna.edu.in/advertisement/SR-Non-Acad-Advt-2026_AIIMS%20Patna_11zon-21122026.pdf"
+    },
+    {
         "date": "21/12/2621/12/2026",
         "board": "RPCAU",
         "title": "Subject Matter Specialist (T-6) in 11 subjects",
@@ -173,6 +189,6 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://rohtas.nic.in",
-        "official_notification": "/cdn-cgi/l/email-protection#4b2a2f283b653924233f2a380b252228652225"
+        "official_notification": "/cdn-cgi/l/email-protection#85e4e1e6f5abf7eaedf1e4f6c5ebece6abeceb"
     }
 ]
