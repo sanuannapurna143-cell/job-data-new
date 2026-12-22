@@ -3,5 +3,55 @@
         "board": "OSSSC",
         "title": "Functionaries in Position",
         "link": "https://www.osssc.gov.in/Pages/Functionaries_Position.aspx"
+    },
+    {
+        "board": "OPSC",
+        "title": "campaignAdvertisementCheck Advertisementchevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/advertisement"
+    },
+    {
+        "board": "OPSC",
+        "title": "id_cardAdmission CertificateDownload Your Admission Certificatechevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/admission_certificate"
+    },
+    {
+        "board": "OPSC",
+        "title": "assignmentResultsView examination resultschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/results"
+    },
+    {
+        "board": "OPSC",
+        "title": "menu_bookSyllabusDownload exam syllabuschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/syllabus"
+    },
+    {
+        "board": "OPSC",
+        "title": "calendar_monthRecruitment CalendarView recruitment schedulechevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/recruitment_calendar"
+    },
+    {
+        "board": "OPSC",
+        "title": "book_ribbonPrevious Question PapersDownload Previous Question Paperschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/previous_question_papers"
+    },
+    {
+        "board": "OPSC",
+        "title": "chrome_reader_modeTransparency & ObjectivityView Transparency & Objectivitychevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/transparency_objectivity"
+    },
+    {
+        "board": "OPSC",
+        "title": "editAttestation & Bio Data FormDownload Formschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/download_forms"
+    },
+    {
+        "board": "OPSC",
+        "title": "book_ribbonGuidelinesView Guidelineschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/guidelines"
+    },
+    {
+        "board": "OPSC",
+        "title": "person_cancelRejection Notice",
+        "link": "https://opsc.gov.in/Public/OPSC/rejection_notice"
     }
 ]

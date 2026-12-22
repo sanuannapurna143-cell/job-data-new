@@ -1,6 +1,38 @@
 [
     {
         "date": "22/12/2622/12/2026",
+        "board": "DLSA Banka",
+        "title": "Para Legal Volunteer (PLV)",
+        "qualification": "Para Legal Volunteer – 100 Posts",
+        "last_date": "10TH",
+        "total_posts": "100",
+        "salary": "Para Legal Volunteers get an honorarium of Rs. 750 per day, payable only for the specific days on which they do work set out in the notice. || The honorarium is payable only for these days: || Days on which the Legal Services Authority assigns the volunteer special work. || Days on which the volunteer brings a person from the village to the Legal Services Authority or the ADR centre for legal services. || Days on which the volunteer actively takes part in organising legal awareness camps in their area.",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://banka.dcourts.gov.in",
+        "official_notification": "https://banka.dcourts.gov.in"
+    },
+    {
+        "date": "22/12/2622/12/2026",
+        "board": "AIIMS Patna",
+        "title": "AIIMS Patna Vacancy 2026 - 42 Professor, Associate Professor and More PostsAIIMS Patna Vacancy 2026",
+        "qualification": "D.M. in Medical Oncology/Hematology (2, 3, 5 or 6 years course after MBBS) or equivalent",
+        "last_date": "DM, M.Ch, MS/MD",
+        "total_posts": "42",
+        "salary": "As per the pay scales of the notice, plus NPA for medical candidates",
+        "age_limit": "The general upper age limit is 50 years for all faculty posts, counted on the cut-off date, and age after relaxation must not exceed 55 years. || The relaxation for the other categories (including OBC, PwBD and Government Servants) is given in the age relaxation table of the official notification. || Age relaxation for Government servants applies only to regular employees of the Central Government. It does not apply to employees of autonomous bodies such as AIIMS, State Governments or PSUs. || SC/ST/OBC candidates applying for unreserved vacancies, or considered against UR posts on merit, get no age relaxation. || PwBD candidates get the age concession whether or not the post is reserved for PwBD. || Relaxation for other categories is regulated by DoPT instructions. The notice also prints the definition of an ex-serviceman.",
+        "application_fee": "The fee is Rs. 2000 for General/OBC and Rs. 1200 for EWS and SC/ST candidates, while PwBD candidates are exempted from paying it. || A fee once remitted will not be refunded under any circumstances. Applications without the prescribed fee will be summarily rejected. A candidate applying for more than one post must fill a separate form and pay the fee separately for each post.",
+        "selection_process": "Applications received by 05 February 2027 are shortlisted, and shortlisted candidates attend an interview where all original certificates and documents are verified. || Shortlisting: the decision of the competent authority on shortlisting, document verification, eligibility and selection is final. || Interview: held by the Standing Selection Committee, which may also select on a lower cadre post where no eligible candidate exists for the higher post. || PwBD candidates: candidature is subject to evaluation by a Medical Board constituted by the Competent Authority, AIIMS Patna.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://aiimspatna.edu.in/",
+        "official_notification": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf"
+    },
+    {
+        "date": "22/12/2622/12/2026",
         "board": "AIIMS Patna",
         "title": "Senior Resident (Non-Academic)",
         "qualification": "Prescribed postgraduate qualification in the concerned specialty. Candidates with MD in General Medicine or MD in Paediatrics are also eligible.",
@@ -189,6 +221,6 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://rohtas.nic.in",
-        "official_notification": "/cdn-cgi/l/email-protection#85e4e1e6f5abf7eaedf1e4f6c5ebece6abeceb"
+        "official_notification": "/cdn-cgi/l/email-protection#b6d7d2d5c698c4d9dec2d7c5f6d8dfd598dfd8"
     }
 ]

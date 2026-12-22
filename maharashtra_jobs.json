@@ -1,6 +1,22 @@
 [
     {
         "date": "22/12/2622/12/2026",
+        "board": "NABARD",
+        "title": "Assistant Manager Grade A",
+        "qualification": "The educational qualification requirements vary according to the service and discipline selected by the candidate. Based on previous recruitment cycles, candidates can refer to the following indicative eligibility requirements for preparation purposes.",
+        "last_date": "Any Bachelors Degree, Any Post Graduate, MBA/PGDM, M.Phil/Ph.D",
+        "total_posts": "158",
+        "salary": "NABARD Grade A Assistant Managers receive a salary comprising basic pay and applicable allowances under the bank's service rules. The revised basic pay, pay scale, gross monthly emoluments and other benefits applicable to the 2026-27 recruitment cycle will be confirmed in the detailed notification. || The salary package may include the following components, subject to applicable service rules: || Basic Pay || Dearness Allowance (DA) || House Rent Allowance (HRA) || Local Compensatory Allowance || Grade Allowance || Other admissible allowances and benefits",
+        "age_limit": "These age limits are based on previous recruitment patterns and are subject to confirmation through the detailed NABARD Grade A Notification 2026.",
+        "application_fee": "Not Announced Yet",
+        "selection_process": "The NABARD Grade A selection process varies depending on the service applied for. Based on previous recruitment cycles, the selection process for RDBS and similar Grade A streams generally includes online examinations, a psychometric test and an interview.",
+        "apply_mode": "Online",
+        "syllabus": "NABARD Grade A Syllabus and Exam Pattern Check Here",
+        "official_website": "https://www.nabard.org/",
+        "official_notification": "https://www.nabard.org/"
+    },
+    {
+        "date": "22/12/2622/12/2026",
         "board": "MSETCL",
         "title": "Assistant Engineer (Transmission); Assistant Engineer (Telecom)",
         "qualification": "Bachelor's Degree in Engineering in Electronics & Telecommunication OR Bachelor's of Technology in Electronics & Telecommunication",
@@ -78,22 +94,6 @@
         "syllabus": "Not Available",
         "official_website": "https://bankofmaharashtra.bank.in/",
         "official_notification": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf"
-    },
-    {
-        "date": "21/12/2621/12/2026",
-        "board": "NABARD",
-        "title": "Assistant Manager Grade A",
-        "qualification": "The short notice does not specify the minimum degree, marks or experience requirements. Candidates must refer to the detailed notification for the qualifications applicable to RDBS, Rajbhasha and Protocol & Security Service.",
-        "last_date": "Any Bachelors Degree, Any Post Graduate, MBA/PGDM, M.Phil/Ph.D",
-        "total_posts": "158",
-        "salary": "The basic pay, pay scale and allowances will need to be confirmed from the detailed recruitment notification.",
-        "age_limit": "21 to 30 years (RDBS/Rajbhasha) || 25 to 40 years (Protocol & Security)",
-        "application_fee": "For General / OBC / EWS: Rs. 850/- (Application Fee Rs. 700 + Intimation Charges Rs. 150) || For SC / ST / PwBD: Rs. 150/- (Intimation Charges only)",
-        "selection_process": "The detailed selection stages and examination pattern are yet to be confirmed for this recruitment cycle. Candidates should check the 2026 notification for the applicable written examinations, assessments and interview requirements.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.nabard.org/",
-        "official_notification": "https://img2.freejobalert.com/news/2026/12/786541-6b28a2e3b0d9659772784.pdf"
     },
     {
         "date": "20/12/2620/12/2026",
@@ -237,7 +237,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://mazagondock.in",
-        "official_notification": "/cdn-cgi/l/email-protection#8fe2ebe3eefbfccfe2eef5ebe0ece4a1ece0e2"
+        "official_notification": "/cdn-cgi/l/email-protection#e8858c84899c9ba88589928c878b83c68b8785"
     },
     {
         "date": "16/12/2616/12/2026",
