@@ -1,18 +1,18 @@
 [
     {
-        "date": "21/12/2026",
-        "board": "SSC",
-        "title": "Stenographers Grade C     – 320 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "31-12-2026",
-        "total_posts": "320",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
+        "date": "23/12/2026",
+        "board": "UPSC",
+        "title": "Combined Defence Services Examination (I), 2027     – 451 Posts",
+        "qualification": "Engineering Degree or B.Sc. with Physics as a core or elective subject from a recognized university or institution, with Physics and Mathematics at the 10+2 level.",
+        "last_date": "24-12-2026",
+        "total_posts": "451",
+        "salary": "Officer cadets selected through the Combined Defence Services Examination receive a fixed training stipend of Rs. 56,100 per month during the prescribed training period. After successful commissioning, officers at the rank of Lieutenant or equivalent are placed in Pay Level 10 under the 7th Central Pay Commission. || Commissioned officers will also receive applicable allowances according to their rank, service, posting location and prevailing Government rules. The detailed pay and allowance structure is provided in Appendix IV of the official notification.",
+        "age_limit": "The age limit for UPSC CDS 1 2027 varies according to the academy. Candidates must satisfy the prescribed date of birth range and marital status requirements applicable to their chosen course. || Both dates in the respective birth date ranges are inclusive. For Air Force Academy candidates, age eligibility is calculated as on 1 January 2028.",
+        "application_fee": "The application fee for UPSC CDS 1 2027 is Rs. 200 for applicable candidates. All female candidates and candidates belonging to the Scheduled Caste and Scheduled Tribe categories are exempted from payment of the examination fee.",
+        "selection_process": "The selection process for UPSC CDS 1 2027 consists of a written examination conducted by UPSC, followed by an Intelligence and Personality Test conducted by the Services Selection Board (SSB). Final admission is subject to merit, medical fitness, eligibility, service preferences and availability of vacancies. || Written Examination:Objective-type examination carrying 300 marks for IMA, INA and AFA or 200 marks for OTA. || SSB Interview:Intelligence and Personality Test carrying 300 marks for IMA, INA and AFA or 200 marks for OTA. || Computerised Pilot Selection System (CPSS):Applicable to Air Force flying entry candidates as prescribed in the official notification. || Document Verification:Verification of original educational qualification, age and other eligibility documents. || Medical Examination:Assessment of fitness according to the respective service standards. || Final Merit List:Preparation of merit based on the written examination and SSB marks, subject to prescribed eligibility and medical fitness requirements.",
         "apply_mode": "Online",
         "syllabus": "Not Available",
-        "official_website": "https://ssc.gov.in/",
-        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+        "official_website": "https://www.upsc.gov.in/",
+        "official_notification": "https://img2.freejobalert.com/news/2026/12/147852-6b0f97cf31fb026427893.pdf"
     }
 ]
