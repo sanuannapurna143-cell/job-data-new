@@ -1,6 +1,22 @@
 [
     {
         "date": "24/12/2624/12/2026",
+        "board": "WCD&SC Mancherial",
+        "title": "Anganwadi Teacher, Anganwadi Helper",
+        "qualification": "Intermediate (10+2) pass; women residing within the Gram Panchayat/Ward/Division of the concerned Anganwadi centre",
+        "last_date": "12TH, Intermediate",
+        "total_posts": "144",
+        "salary": "Not Available",
+        "age_limit": "18 to 35 years (as on 1 July 2026)",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "http://wdcw.tg.nic.in",
+        "official_notification": "https://cdn.s3waas.gov.in/s33dd48ab31d016ffcbf3314df2b3cb9ce/uploads/2026/12/17981086761792.pdf"
+    },
+    {
+        "date": "24/12/2624/12/2026",
         "board": "ESIC Hyderabad",
         "title": "Professor, Associate Professor, Assistant Professor and Senior Resident",
         "qualification": "The notification refers to the NMC Gazette Notification dated 30 June 2025 for detailed educational qualifications and experience requirements, including the applicable academic qualification provisions during the transition period under Tables A and C.",
@@ -109,6 +125,6 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://aiimsbibinagar.edu.in",
-        "official_notification": "/cdn-cgi/l/email-protection#82f0e7e1f0f7ebf6efe7ecf6c2e3ebebeff1e0ebe0ebece3e5e3f0ace7e6f7acebec"
+        "official_notification": "/cdn-cgi/l/email-protection#4d3f282e3f382439202823390d2c2424203e2f242f24232c2a2c3f63282938632423"
     }
 ]
