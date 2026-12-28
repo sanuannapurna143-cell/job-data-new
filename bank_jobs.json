@@ -273,22 +273,6 @@
     },
     {
         "date": "18/12/2026",
-        "board": "DCCB",
-        "title": "Appraiser     – 1 Posts",
-        "qualification": "Minimum educational qualification of Xth; skilled goldsmith with goldsmith registration certificate",
-        "last_date": "28-12-2026",
-        "total_posts": "1",
-        "salary": "Appraiser's fee; the amount is not printed in the notice",
-        "age_limit": "Minimum 18 years completed, not exceeding 60 years",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://visakhapatnamdccb.bank.in",
-        "official_notification": "https://visakhapatnamdccb.bank.in/api/uploads/notifications/20261218084501_6fe56810_Post_of_Appraisers_in_the_DCCB.pdf"
-    },
-    {
-        "date": "18/12/2026",
         "board": "NHB",
         "title": "General Manager (Information Technology), Assistant General Manager (Human Resource)     – 2 Posts",
         "qualification": "GM (IT): B. Tech / BE in Computer Science / Information Technology. AGM (HR): MBA (HR) / PGDM (HR)",
@@ -353,22 +337,6 @@
     },
     {
         "date": "15/12/2026",
-        "board": "MCC Bank",
-        "title": "Senior Manager, Manager, Assistant Manager and 2 more",
-        "qualification": "Degree from a recognized university with computer operations and application knowledge along with specific banking experience.",
-        "last_date": "28-12-2026",
-        "total_posts": "29",
-        "salary": "28100-50100",
-        "age_limit": "Age relaxation for all posts: SC/ST/Cat-1 40, OBC (2A, 2B, 3A, 3B) 38, General 35.",
-        "application_fee": "Payment mode: Demand Draft (DD) drawn from any commercial bank or cooperative bank in favor of 'The Mangalore Catholic Co-operative Bank Ltd.,'.",
-        "selection_process": "Not Available",
-        "apply_mode": "Offline",
-        "syllabus": "Not Available",
-        "official_website": "https://www.mcc.bank.in",
-        "official_notification": "https://www.mcc.bank.in/forms/recruitment-rules.pdf"
-    },
-    {
-        "date": "15/12/2026",
         "board": "UCO Bank",
         "title": "AI/ML Advisor; Cyber Security Advisor",
         "qualification": "Based on qualification, overall suitability and market benchmark of the post",
@@ -430,37 +398,5 @@
         "syllabus": "Not Available",
         "official_website": "https://sbi.bank.in/web/careers",
         "official_notification": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238"
-    },
-    {
-        "date": "08/12/2026",
-        "board": "BOB",
-        "title": "Assistant Vice President I – AI Engineer, Assistant Vice President I - Acquisition & Relationship Manager, Deputy Manager – PeopleSoft Technical Developer – HRMS and 24 more",
-        "qualification": "Mandatory: Full-time BE / BTech (Computer Science & Engineering / Computer Science / Information Technology / Electronics & Communications / Electronic & Instrumentation / Electronics & Electrical Engineering) or MCA / MSc (Computer Science / IT / Cyber Security) or M.Tech in Cyber Security AND CISSP/CISA/CISM certification. Minimum 12 years' experience in IT and/or Information Security, of which at least 10 years in Information Security",
-        "last_date": "28-12-2026",
-        "total_posts": "138",
-        "salary": "Not Available",
-        "age_limit": "Posts",
-        "application_fee": "Payment mode: Online through the payment gateway using Debit Card / Credit Card / Internet Banking / UPI etc. Last date to pay the fee: 28 December 2026.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.bankofbaroda.bank.in",
-        "official_notification": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf"
-    },
-    {
-        "date": "08/12/2026",
-        "board": "BOB",
-        "title": "Manager – AI Engineer; Officer in Company Secretariat Department; Manager in Company Secretariat Department",
-        "qualification": "Educational qualifications must be from a college, institution or university recognized by the Government of India / Govt. bodies / AICTE. || Post-qualification experience of less than six months in any organization as on 01.12.2026 is not counted, except when it is part of the current employment. || Experience in the Clerical cadre is not counted. || Teaching and Training experience is not counted. || The date of passing is the date on the mark-sheet or provisional certificate issued by the University/Institute. || The percentage in Graduation/Post Graduation must be entered to two decimals; CGPA/OGPA must be converted into a percentage, and the conversion norms certificate must be produced if called for interview. Fractions of a percentage are ignored (59.99% is treated as less than 60%).",
-        "last_date": "28-12-2026",
-        "total_posts": "Vacancy Type",
-        "salary": "The scales of pay are as amended from time to time. Salary and other emoluments are governed by the industry-level bipartite settlement and the Joint Note applicable to officers in the banking sector. In addition to basic pay, selected candidates are entitled to allowances and benefits as per the Bank's policies, which may include bank-specific allowances, perquisites and other facilities, subject to revision. The notice does not mention the in-hand salary.",
-        "age_limit": "The age limit differs from post to post and is counted as on 01.12.2026. The maximum age shown is for General category candidates.",
-        "application_fee": "The fee is paid online through the payment gateway using Debit Card / Credit Card / Internet Banking / UPI etc., by 28 December 2026. Transaction charges are borne by the candidate. The fee is non-refundable, whether or not an online test is conducted and whether or not the candidate is shortlisted for interview. No refund is given for duplicate payments. If the online transaction fails, the candidate must register again and pay online.",
-        "selection_process": "The selection process may comprise the following stages: || Application Scrutiny || Online Test || Psychometric Test or any other test deemed suitable || Group Discussion and/or Interview / Multiple rounds of Interviews",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.bankofbaroda.bank.in",
-        "official_notification": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf"
     }
 ]

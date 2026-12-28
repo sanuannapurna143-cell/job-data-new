@@ -49,22 +49,6 @@
     },
     {
         "date": "16/12/2026",
-        "board": "SJVN",
-        "title": "Graduate, Technician (Diploma) and Technician (ITI) Apprentice",
-        "qualification": "Graduate Apprentice:Full-time four-year Bachelor's Degree in Engineering in the relevant discipline from an institute or university recognized by AICTE. || Technician (Diploma) Apprentice:Full-time three-year Polytechnic Diploma in Engineering in the relevant discipline from an institute or university recognized by AICTE or the State Board of Technical Education. || Technician (ITI) Apprentice:Matriculation (Class 10) with a regular full-time ITI course in the respective trade recognized by NCVT or SCVT.",
-        "last_date": "28-12-2026",
-        "total_posts": "100",
-        "salary": "Selected candidates will receive a monthly stipend according to their apprenticeship category.",
-        "age_limit": "The minimum age limit is 18 years and the maximum age limit is 30 years as on the closing date of the advertisement. Applicable age relaxation will be provided to eligible reserved-category candidates.",
-        "application_fee": "The application fee of Rs. 100 is payable through the online e-recruitment portal. The fee once paid will not be refunded under any circumstances.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.sjvn.nic.in/",
-        "official_notification": "https://www.sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship_0.pdf"
-    },
-    {
-        "date": "16/12/2026",
         "board": "Mazagon Dock",
         "title": "Engineering Graduate Apprentice, General Stream Graduate Apprentice, Diploma Apprentice",
         "qualification": "Degree in B.B.A., B.Com, B.C.A. & B.S.W. in the relevant discipline, or the equivalent professional body examination listed below",
@@ -126,21 +110,5 @@
         "syllabus": "Not Available",
         "official_website": "https://meity.gov.in/",
         "official_notification": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf"
-    },
-    {
-        "date": "24/11/2026",
-        "board": "BHEL",
-        "title": "Engineer/Executive Trainee & Supervisor Trainee     – 415 Posts",
-        "qualification": "Candidates must possess both of the following qualifications: || A full-time regular Bachelor's Degree from a recognized Indian university with at least 60% aggregate marks. || A two-year full-time regular postgraduate Degree or Diploma in HR, Personnel Management, Industrial Relations, Social Work or an MBA, with at least 55% aggregate marks. || Candidates with postgraduate qualifications in Social Work or Business Administration must have studied Personnel Management, Labour Welfare or HRM as a specialization or elective in their final year.",
-        "last_date": "28-12-2026",
-        "total_posts": "415",
-        "salary": "Both recruitment categories provide one year of training, followed by absorption into the corresponding BHEL position upon successful completion.",
-        "age_limit": "The upper age limit will be calculated as on 1 November 2026 .",
-        "application_fee": "Both advertisements prescribe the same category-wise examination and processing charges. || Payment Mode: Internet Banking, Debit Card, Credit Card or other methods supported by the recruitment payment gateway. || The fee is non-refundable. Additional bank transaction charges may apply depending on the chosen payment method.",
-        "selection_process": "The selection process is different for Engineer/Executive Trainee and Supervisor Trainee posts.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://careers.bhel.in/",
-        "official_notification": "https://careers.bhel.in/"
     }
 ]

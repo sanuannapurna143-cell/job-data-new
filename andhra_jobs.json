@@ -1,6 +1,22 @@
 [
     {
         "date": "28/12/2628/12/2026",
+        "board": "NTR District Health Society",
+        "title": "NTR District Health Society Vacancy 2026 - 57 ASHA PostsNTR District Health Society ASHA Vacancy 2026",
+        "qualification": "ASHA – 57 Posts",
+        "last_date": "10TH, 12TH, Intermediate",
+        "total_posts": "57",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://ntr.ap.gov.in/notice_category/recruitment/",
+        "official_notification": "https://cdn.s3waas.gov.in/s39461cce28ebe3e76fb4b931c35a169b0/uploads/2026/12/17984576095646.pdf"
+    },
+    {
+        "date": "28/12/2628/12/2026",
         "board": "Kurnool District",
         "title": "Kurnool District Vacancy 2026 - 45 Main Anganwadi Worker, Anganwadi Helper PostsKurnool District Vacancy 2026",
         "qualification": "Must have passed 10th class through boards recognised by the Andhra Pradesh State Government",
@@ -94,21 +110,5 @@
         "syllabus": "Not Available",
         "official_website": "https://psc.ap.gov.in/",
         "official_notification": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf"
-    },
-    {
-        "date": "07/12/2607/12/2026",
-        "board": "APSRTC",
-        "title": "Diesel Mechanic, Motor Mechanic, Electrician and 5 more",
-        "qualification": "ITI pass in the trade concerned (Diesel Mechanic, Motor Mechanic, Electrician, Welder, Painter, Machinist, Fitter, Draftsman Civil) from an ITI within SPSR Nellore, Prakasam, Markapuram, Tirupati or Chittoor district",
-        "last_date": "ITI",
-        "total_posts": "301",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Rs. 100 fee and GST Rs. 18",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.apsrtc.ap.gov.in",
-        "official_notification": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf"
     }
 ]

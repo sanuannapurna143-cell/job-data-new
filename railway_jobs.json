@@ -1,6 +1,22 @@
 [
     {
         "date": "28/12/2026",
+        "board": "RRC SWR",
+        "title": "Group C and Group D",
+        "qualification": "Details available on the official website",
+        "last_date": "31-01-2027",
+        "total_posts": "46",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.rrchubli.in/",
+        "official_notification": "https://img2.freejobalert.com/news/2026/12/091763-6b31e2b5c03c256103900.pdf"
+    },
+    {
+        "date": "28/12/2026",
         "board": "RRB",
         "title": "Various Level 1 (Group D) Posts",
         "qualification": "As per Detailed CEN",
@@ -61,7 +77,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#e69483859292a6948f928395c885898b"
+        "official_notification": "/cdn-cgi/l/email-protection#35475056414175475c4150461b565a58"
     },
     {
         "date": "24/12/2026",
@@ -77,7 +93,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#b1c3d4d2c5c5f1c3d8c5d4c29fd2dedc"
+        "official_notification": "/cdn-cgi/l/email-protection#dcaeb9bfa8a89caeb5a8b9aff2bfb3b1"
     },
     {
         "date": "24/12/2026",
@@ -109,7 +125,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#483a2d2b3c3c083a213c2d3b662b2725"
+        "official_notification": "/cdn-cgi/l/email-protection#790b1c1a0d0d390b100d1c0a571a1614"
     },
     {
         "date": "23/12/2026",
@@ -125,7 +141,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection#b6c4d3d5c2c2f6c4dfc2d3c598d5d9db"
+        "official_notification": "/cdn-cgi/l/email-protection#e19384829595a19388958492cf828e8c"
     },
     {
         "date": "23/12/2026",
@@ -560,22 +576,6 @@
         "official_notification": "https://cris.org.in/PDF/Non_Gazetted/Vacancy%20Notice%20AM%20WGPS.pdf"
     },
     {
-        "date": "12/12/2026",
-        "board": "UPMRC",
-        "title": "Project Director     – 1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "28-12-2026",
-        "total_posts": "1",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Eligible candidates will be called for an interview at Lucknow. Selection is based on Interview basis. The Uttar Pradesh Metro Rail Corporation Limited reserves the right to shortlist candidates for interview.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://upmetrorail.com/",
-        "official_notification": "https://upmrcl-media.s3.amazonaws.com/media/documents/Notification-Project_Director_rotated_YZ0HoAu.pdf"
-    },
-    {
         "date": "11/12/2026",
         "board": "DMRC",
         "title": "General Manager (Rolling Stock)     – 1 Posts",
@@ -910,21 +910,5 @@
         "syllabus": "Not Available",
         "official_website": "https://rrcpryj.org",
         "official_notification": "https://rrcpryj.org/wp-content/uploads/2026/11/Indicative-Notice-SG_English.pdf"
-    },
-    {
-        "date": "25/11/2026",
-        "board": "RITES",
-        "title": "Chief Executive Officer     – 1 Posts",
-        "qualification": "Educational Qualification, Vigilance/DAR history, Performance in service (APARs), and Interview",
-        "last_date": "28-12-2026",
-        "total_posts": "Complete Vacancy Circular No. 23/26 (D)",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Candidates are evaluated based on a total of 100 marks distributed across multiple criteria: || Educational Qualification: 15 marks (10 marks for basic minimum qualification in relevant discipline and 5 marks for additional qualifications with 1 mark per relevant additional qualification up to maximum 5). || Vigilance/DAR: 10 marks (10 marks for no vigilance history or cases closed without any action; 7.5 marks for cases closed with minor penalty action; 5 marks for cases closed with major penalty action). || Performance in Service: 25 marks based on APARs for the past 5 years. || Performance in Interview: 50 marks allocated for domain knowledge, work experience, managerial competency, and overall suitability, to be decided by the Interview Committee. || Candidates securing a score of 60% or above shall be qualified for being considered as per the order of merit in the merit list.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "http://www.rites.com",
-        "official_notification": "/cdn-cgi/l/email-protection"
     }
 ]
