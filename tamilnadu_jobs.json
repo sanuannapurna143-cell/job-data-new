@@ -1,10 +1,26 @@
 [
     {
-        "date": "27/12/2627/12/2026",
+        "date": "28/12/2628/12/2026",
+        "board": "NPCIL",
+        "title": "Stipendiary Trainee/Scientific Assistant, Stipendiary Trainee/Technician, Assistant Grade-1 (Finance & Accounts), Attendant/A (Male)",
+        "qualification": "Relevant AICTE-approved engineering diploma with at least 60% marks. The notification specifies eligible diploma branches. English must have been a subject at SSC or HSC level. A second-year diploma entered through lateral entry after Class 10 and ITI is not eligible.",
+        "last_date": "Diploma, ITI, 12TH",
+        "total_posts": "68",
+        "salary": "Category-I and Category-II trainees receive a monthly stipend during training. The notification gives the following amounts and post-training pay details. || Appointment to the trainee posts after training is subject to successful completion and the terms in the notification. The notice also lists applicable allowances and benefits for appointed employees.",
+        "age_limit": "The age is calculated as on 18 January 2027. Category-wise relaxations are provided under the rules stated in the notification.",
+        "application_fee": "The fee is non-refundable and applies only to male candidates in the General, EWS and OBC categories. || Women, SC, ST, PwBD and ex-servicemen candidates, Dependents of Defence Personnel Killed in Action (DODPKIA), and NPCIL employees are exempt from the fee.",
+        "selection_process": "Selection varies by post and includes computer-based examinations, interview or skill test where specified. || All candidates must qualify at each prescribed stage. The notification provides the detailed examination pattern, qualifying marks and post-specific conditions.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.npcil.nic.in/",
+        "official_notification": "https://www.npcilcareers.co.in/MAPSSTSA20261222/documents/advt.pdf"
+    },
+    {
+        "date": "28/12/2628/12/2026",
         "board": "MHC",
         "title": "Junior Transcriptor (Typist), Photocopier Operator (Xerox Operator), Transport Assistant / Chauffeur (Driver), Bearer",
         "qualification": "Photocopier Operator, Junior Transcriptor and More – 143 PostsAge: 18-35 | Pay: ₹21,700-92,300 a month",
-        "last_date": "Graduate, 10TH, 12TH",
+        "last_date": "10TH, 12TH, 8TH, Graduate",
         "total_posts": "Official notification with vacancy annexure",
         "salary": "Rs.29,200 – 92,300",
         "age_limit": "Applicants must have attained 18 years on 01.07.2026 and not completed 35 years if Unreserved, or 40 years for reserved categories and destitute widows. || Candidates should not have been born after 01.07.2008. The upper limits below apply to all posts and include the five-year increase under G.O. (Ms.) No. 68 dated 30.10.2026. || Candidates outside SC, SC(A), ST, MBC/DC, BC and BCM who have put in 5 years of service in the State or Central Government cannot apply, even if within the age limit.",
@@ -30,22 +46,6 @@
         "syllabus": "Not Available",
         "official_website": "https://uiic.co.in/",
         "official_notification": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf"
-    },
-    {
-        "date": "24/12/2624/12/2026",
-        "board": "NPCIL",
-        "title": "Stipendiary Trainee/Scientific Assistant, Stipendiary Trainee/Technician, Assistant Grade-I (F&A) and Nurse/A (Male)",
-        "qualification": "Minimum qualifying marks, subject combinations, recognized institutions, experience requirements and professional registration conditions must be checked against the detailed recruitment advertisement.",
-        "last_date": "Diploma",
-        "total_posts": "68",
-        "salary": "As the recruitment includes stipendiary trainees alongside finance and nursing personnel, the remuneration structure may differ between the advertised positions. NPCIL has not specified the stipend amounts or pay scales in the available short advertisement. || Candidates applying for Stipendiary Trainee positions should also examine the prescribed training duration, stipend conditions and provisions relating to appointment after successful completion of training.",
-        "age_limit": "The available short advertisement does not mention the minimum or maximum age for the advertised posts. Applicants should verify the age criteria separately for Stipendiary Trainee, Assistant Grade-I and Nurse/A positions from the detailed notification. || The applicable age calculation date and upper age relaxation for reserved categories must also be confirmed before registration.",
-        "application_fee": "Application fee details are not specified in the short notification. NPCIL's detailed advertisement should be consulted for the fee applicable to each post, eligible category-wise exemptions and the prescribed payment method.",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.npcil.nic.in/",
-        "official_notification": "https://img2.freejobalert.com/news/2026/12/63254-6b2c95972a7f690422268.pdf"
     },
     {
         "date": "24/12/2624/12/2026",
@@ -128,22 +128,6 @@
         "official_notification": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/100925"
     },
     {
-        "date": "10/12/2610/12/2026",
-        "board": "DHS Coimbatore",
-        "title": "Consultant, Dispenser-NRHM, Dispenser, Therapeutic Assistant, Multi purpose Worker-NRHM, MPW/ Attender and other posts",
-        "qualification": "Diploma in Medical Laboratory Technician, and 1 year in the field of Medical Laboratory Diagnostic/ Research Experience",
-        "last_date": "8TH, ANM, Post Graduate, BSMS, D.Pharm, Diploma, DMLT",
-        "total_posts": "99",
-        "salary": "Salary Per Month",
-        "age_limit": "The notice prints no age cut-off date and no age relaxation.",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://Coimbatore.nic.in",
-        "official_notification": "https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/12/17968905386775.pdf"
-    },
-    {
         "date": "05/12/2605/12/2026",
         "board": "NLC",
         "title": "Nurse, Male Nursing Assistant, Female Nursing Assistant, Maternity Assistant, Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist",
@@ -174,21 +158,5 @@
         "syllabus": "Detailed Syllabus and Exam Pattern View Notification and Annexure III",
         "official_website": "https://www.tnpsc.gov.in/",
         "official_notification": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf"
-    },
-    {
-        "date": "19/11/2619/11/2026",
-        "board": "Salem City Health Society",
-        "title": "Lab Technician, Auxiliary Nurse Midwives (ANM), Multi Purpose Hospital Worker",
-        "qualification": "Lab Technician, ANM and More – 30 PostsAge: up to 40 | Pay: ₹11,000-17,500 a month",
-        "last_date": "12TH, 8TH, ANM, DMLT",
-        "total_posts": "30",
-        "salary": "17,000/-",
-        "age_limit": "Below 40 Years (printed as \"Age Preference\", all posts)",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "http://salemcorporation.gov.in",
-        "official_notification": "http://salemcorporation.gov.in/download/Notification_ANM,LT,MPHW_2026.pdf"
     }
 ]
