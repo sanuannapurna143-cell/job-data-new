@@ -1,6 +1,22 @@
 [
     {
         "date": "29/12/2026",
+        "board": "ICAR-SBI",
+        "title": "Young Professional-I",
+        "qualification": "Bachelor's degree in Agriculture or Life Sciences from a recognized university",
+        "last_date": "04-01-2027",
+        "total_posts": "1",
+        "salary": "Not Available",
+        "age_limit": "21 to 45 years (as on 4 January 2027)",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Walk-in",
+        "syllabus": "Not Available",
+        "official_website": "https://sbi.icar.gov.in/",
+        "official_notification": "https://drive.usercontent.google.com/download?id=122uvbN4Rcc0BvaHpkPaSSEXVotk10BhZ&export=download"
+    },
+    {
+        "date": "29/12/2026",
         "board": "AP Mahesh Bank",
         "title": "Marketing Officer",
         "qualification": "Graduate in any discipline from a recognized University. MBA/Post Graduate in Marketing will be preferred. Preferably 1 - 2 years experience in Banking / Financial Services / Marketing.",

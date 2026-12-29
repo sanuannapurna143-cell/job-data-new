@@ -1,6 +1,22 @@
 [
     {
         "date": "29/12/2629/12/2026",
+        "board": "MSSIDC",
+        "title": "Trainee, Trainer, Co-Trainer",
+        "qualification": "Trainee: at least able to read and write. Trainer and Co-Trainer: qualification not specified in the notice.",
+        "last_date": "10TH",
+        "total_posts": "32",
+        "salary": "Rs. 6200 per month training allowance as per rules",
+        "age_limit": "Varies by post - see the table below",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://mssidc.maharashtra.gov.in/",
+        "official_notification": "https://mssidc.maharashtra.gov.in/Site/Upload/Pdf/Paithani_Weaving_Training.pdf"
+    },
+    {
+        "date": "29/12/2629/12/2026",
         "board": "RCF",
         "title": "Physician, Orthopedic surgeon, Dentist, Dental Surgeon, Ayurvedic Physician and other posts (22 posts in all, including Panel Doctor)",
         "qualification": "Specialist Doctors, Super-Specialist Doctors and More – 36 PostsPay: ₹2,100 a month",
@@ -142,22 +158,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.mahatransco.in",
         "official_notification": "https://www.mahatransco.in/uploads/news/news_1797863574.pdf"
-    },
-    {
-        "date": "21/12/2621/12/2026",
-        "board": "GMC Baramati",
-        "title": "Professor, Associate Professor, Assistant Professor",
-        "qualification": "Essential qualification, experience and eligibility as per NMC notification dated 14.02.2022 and 30.06.2025; teaching experience as per NMC standards; research papers and other qualifications as per Medical Council of India standards; permanent medical registration mandatory.",
-        "last_date": "MBBS",
-        "total_posts": "48",
-        "salary": "Rs.2,00,000 per month (non-retired candidates)",
-        "age_limit": "Maximum 69 years (at the time of appointment)",
-        "application_fee": "Payment mode: At the college office (Cashier, Cash Branch) against a government receipt.",
-        "selection_process": "Not Available",
-        "apply_mode": "Offline",
-        "syllabus": "Not Available",
-        "official_website": "https://www.gmcbaramati.org",
-        "official_notification": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/12/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B5-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A5%8D%E0%A4%AF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%AC%E0%A4%B0-2026-%E0%A4"
     },
     {
         "date": "21/12/2621/12/2026",
@@ -333,7 +333,7 @@
         "apply_mode": "Online",
         "syllabus": "Not Available",
         "official_website": "https://mazagondock.in",
-        "official_notification": "/cdn-cgi/l/email-protection#87eae3ebe6f3f4c7eae6fde3e8e4eca9e4e8ea"
+        "official_notification": "/cdn-cgi/l/email-protection#8ee3eae2effafdcee3eff4eae1ede5a0ede1e3"
     },
     {
         "date": "16/12/2616/12/2026",
