@@ -6,6 +6,11 @@
     },
     {
         "board": "OPSC",
+        "title": "notifications_activeNotificationsNEWView Notificationschevron_right",
+        "link": "https://opsc.gov.in/Public/OPSC/notifications"
+    },
+    {
+        "board": "OPSC",
         "title": "campaignAdvertisementCheck Advertisementchevron_right",
         "link": "https://opsc.gov.in/Public/OPSC/advertisement"
     },
