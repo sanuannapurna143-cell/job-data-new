@@ -1,6 +1,22 @@
 [
     {
         "date": "30/12/2630/12/2026",
+        "board": "WBPRB",
+        "title": "Rifleman",
+        "qualification": "Passed Madhyamik or equivalent Examination from the West Bengal Board of Secondary Education or its equivalent",
+        "last_date": "10TH",
+        "total_posts": "985",
+        "salary": "Not Available",
+        "age_limit": "The age limit for WBPRB Rifleman is not less than 18 years and not more than 35 years as on 01.01.2026, with the upper limit relaxable for certain categories.",
+        "application_fee": "Not Available",
+        "selection_process": "The notice calls the selection by the West Bengal Police Recruitment Board transparent and purely merit based, and it names no further stages. || The notice also warns applicants against touts and racketeers who may mislead candidates with false promises of selection for the job on illegal consideration.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://prb.wb.gov.in",
+        "official_notification": "https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf"
+    },
+    {
+        "date": "30/12/2630/12/2026",
         "board": "SER",
         "title": "Act Apprentice",
         "qualification": "10th Class with minimum 50% marks + ITI in the relevant trade (NCVT/SCVT)",

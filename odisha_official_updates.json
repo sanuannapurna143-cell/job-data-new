@@ -16,12 +16,12 @@
     },
     {
         "board": "OPSC",
-        "title": "id_cardAdmission CertificateDownload Your Admission Certificatechevron_right",
+        "title": "id_cardAdmission CertificateNEWDownload Your Admission Certificatechevron_right",
         "link": "https://opsc.gov.in/Public/OPSC/admission_certificate"
     },
     {
         "board": "OPSC",
-        "title": "assignmentResultsView examination resultschevron_right",
+        "title": "assignmentResultsNEWView examination resultschevron_right",
         "link": "https://opsc.gov.in/Public/OPSC/results"
     },
     {
