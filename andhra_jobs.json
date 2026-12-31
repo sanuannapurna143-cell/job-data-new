@@ -1,5 +1,21 @@
 [
     {
+        "date": "31/12/2631/12/2026",
+        "board": "APPSC",
+        "title": "Senior Lecturer DIET, Lecturer SCERT and Lecturer DIET",
+        "qualification": "Date of Detailed Notification (07 December 2026)",
+        "last_date": "Any Post Graduate, B.Ed, M.Ed",
+        "total_posts": "160",
+        "salary": "The APPSC DIET Lecturer salary varies by post. Senior Lecturer DIET carries a pay scale of Rs. 61,960–1,51,370, Lecturer SCERT carries Rs. 57,700–1,82,400, and Lecturer DIET carries Rs. 54,060–1,40,540. || The figures above represent the advertised pay scales, not monthly take-home salary.",
+        "age_limit": "Age relaxation: SC, ST, BC and EWS - 5 years; Persons with Benchmark Disabilities - 10 years; Ex-Servicemen and N.C.C. instructors - 3 years plus the length of service in the armed forces / NCC; regular A.P. State Government employees - length of regular service up to 5 years; retrenched temporary employees of the State Census Department with at least 6 months of service - 3 years.",
+        "application_fee": "Application processing fee: Rs. 250. || Examination fee: Rs. 120. || The examination fee of Rs. 120 is waived for SC, ST, BC, PBD and Ex-Servicemen candidates, families with a Household Supply White Card (residents of Andhra Pradesh), and unemployed youth as per G.O.Ms.No.439 (declaration to be submitted). || Applicants from other States pay both the Rs. 120 examination fee and the Rs. 250 processing fee. || Payment is online only (Net Banking / Credit Card / Debit Card); the fee is not refunded.",
+        "selection_process": "APPSC has confirmed that recruitment to the advertised lecturer posts will involve a single-level Computer Based Recruitment Test (CBRT). There will be no separate screening test, irrespective of the number of applications received. || Single-level examination. || Online Computer Based Recruitment Test (CBRT). || No separate screening test. || Normalization of marks may be applied if the examination is conducted in multiple sessions. || The written examination is objective type with three papers: || Negative marking: 1/3 of the marks of the question for each wrong answer. || Candidates shortlisted after the written examination must qualify the Computer Proficiency Test (CPT). || Selection is on merit in the written examination; minimum qualifying marks are 40% for OC & EWS, 35% for BC and 30% for SC, ST and PBD. || Question papers are in Telugu and English (Urdu and English for the Urdu Medium posts); the exam date will be intimated later. || Exam centres: Srikakulam, Vizianagaram, Visakhapatnam, East Godavari, West Godavari, Krishna, Guntur, Prakasam, SPSR Nellore, Chittoor, Anantapuramu, Kurnool and YSR Kadapa.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://psc.ap.gov.in/",
+        "official_notification": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf"
+    },
+    {
         "date": "30/12/2630/12/2026",
         "board": "APHC",
         "title": "Office Subordinate",
@@ -222,21 +238,5 @@
         "syllabus": "Not Available",
         "official_website": "https://nitandhra.ac.in",
         "official_notification": "https://nitandhra.ac.in/main/Announcements/2026/NIT_Andhra_Regular_Faculty_Notification_2026_Final_10.12.2026.pdf"
-    },
-    {
-        "date": "08/12/2608/12/2026",
-        "board": "APPSC",
-        "title": "Senior Lecturer DIET, Lecturer SCERT and Lecturer DIET",
-        "qualification": "Date of Detailed Notification (07 December 2026)",
-        "last_date": "Any Post Graduate, B.Ed, M.Ed",
-        "total_posts": "160",
-        "salary": "The APPSC DIET Lecturer salary varies by post. Senior Lecturer DIET carries a pay scale of Rs. 61,960–1,51,370, Lecturer SCERT carries Rs. 57,700–1,82,400, and Lecturer DIET carries Rs. 54,060–1,40,540. || The figures above represent the advertised pay scales, not monthly take-home salary.",
-        "age_limit": "Age relaxation: SC, ST, BC and EWS - 5 years; Persons with Benchmark Disabilities - 10 years; Ex-Servicemen and N.C.C. instructors - 3 years plus the length of service in the armed forces / NCC; regular A.P. State Government employees - length of regular service up to 5 years; retrenched temporary employees of the State Census Department with at least 6 months of service - 3 years.",
-        "application_fee": "Application processing fee: Rs. 250. || Examination fee: Rs. 120. || The examination fee of Rs. 120 is waived for SC, ST, BC, PBD and Ex-Servicemen candidates, families with a Household Supply White Card (residents of Andhra Pradesh), and unemployed youth as per G.O.Ms.No.439 (declaration to be submitted). || Applicants from other States pay both the Rs. 120 examination fee and the Rs. 250 processing fee. || Payment is online only (Net Banking / Credit Card / Debit Card); the fee is not refunded.",
-        "selection_process": "APPSC has confirmed that recruitment to the advertised lecturer posts will involve a single-level Computer Based Recruitment Test (CBRT). There will be no separate screening test, irrespective of the number of applications received. || Single-level examination. || Online Computer Based Recruitment Test (CBRT). || No separate screening test. || Normalization of marks may be applied if the examination is conducted in multiple sessions. || The written examination is objective type with three papers: || Negative marking: 1/3 of the marks of the question for each wrong answer. || Candidates shortlisted after the written examination must qualify the Computer Proficiency Test (CPT). || Selection is on merit in the written examination; minimum qualifying marks are 40% for OC & EWS, 35% for BC and 30% for SC, ST and PBD. || Question papers are in Telugu and English (Urdu and English for the Urdu Medium posts); the exam date will be intimated later. || Exam centres: Srikakulam, Vizianagaram, Visakhapatnam, East Godavari, West Godavari, Krishna, Guntur, Prakasam, SPSR Nellore, Chittoor, Anantapuramu, Kurnool and YSR Kadapa.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://psc.ap.gov.in/",
-        "official_notification": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf"
     }
 ]
