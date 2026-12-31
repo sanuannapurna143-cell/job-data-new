@@ -1,6 +1,38 @@
 [
     {
         "date": "31/12/2631/12/2026",
+        "board": "GTBH",
+        "title": "GTBH Vacancy 2027 - 39 Junior Resident (MBBS) PostsGTBH Junior Resident (MBBS) Vacancy 2027",
+        "qualification": "Applicants need an MBBS degree from a recognized University or Institute approved by NMC, Delhi Medical Council registration or acknowledgement at interview, and must be Indian citizens.",
+        "last_date": "MBBS",
+        "total_posts": "Vacancy and result are to be displayed here",
+        "salary": "Not Available",
+        "age_limit": "The age eligibility is counted as on the date of interview, 12.01.2027. The notice states that age relaxation for SC/ST/OBC/PH candidates applies as per instructions of the Govt. of India issued from time to time.",
+        "application_fee": "The Bank Draft (in original) must be drawn in favour of \"PAO-VIII GNCT of Delhi\", payable at New Delhi, and issued by Delhi Bank Branches. The application fee will not be refunded in any circumstances.",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://health.delhi.gov.in",
+        "official_notification": "https://forms.gle/2S5zA1ZPFb14u1Rd8"
+    },
+    {
+        "date": "31/12/2631/12/2026",
+        "board": "SSC",
+        "title": "SSC Vacancy 2027 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2027",
+        "qualification": "Stenographers Grade C – 320 Posts",
+        "last_date": "Any Graduate",
+        "total_posts": "320",
+        "salary": "Not Available",
+        "age_limit": "Not Available",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://ssc.gov.in/",
+        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    },
+    {
+        "date": "31/12/2631/12/2026",
         "board": "RRB",
         "title": "Various Level 1 (Group D) Posts",
         "qualification": "Group D – 35600 Posts",
@@ -66,7 +98,7 @@
     {
         "date": "30/12/2630/12/2026",
         "board": "OICL",
-        "title": "OICL Vacancy 2026 - 596 Administrative Officer PostsOICL Administrative Officer Vacancy 2026",
+        "title": "OICL Vacancy 2027 - 596 Administrative Officer PostsOICL Administrative Officer Vacancy 2027",
         "qualification": "Applicants must hold the required qualification by 30 November 2026. The minimum marks requirement is generally 60%, or 55% for SC/ST candidates, unless a discipline-specific condition is stated below. || Applicants must have a valid marksheet or degree certificate as on 30 November 2026. Where a university awards CGPA/OGPA, candidates must provide the prescribed conversion certificate. Fractional percentages are ignored; for example, 59.99% is below 60%.",
         "last_date": "BDS, B.Tech/B.E, BAMS, M.E/M.Tech, MBA/PGDM, Master of Dental Surgery, MS/MD, Member of ICAI",
         "total_posts": "596",
@@ -176,22 +208,6 @@
         "official_notification": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf"
     },
     {
-        "date": "24/12/2624/12/2026",
-        "board": "ICSIL",
-        "title": "Photographer; Assistant Information Officer (AIO)",
-        "qualification": "Degree with diploma/PG diploma in journalism etc., or degree in journalism/mass communication; plus one year's experience (details below)",
-        "last_date": "12TH, Graduate, 10TH, Diploma, PG Diploma",
-        "total_posts": "36",
-        "salary": "Not Available",
-        "age_limit": "Varies by post",
-        "application_fee": "One-time registration fee Rs. 590 (non-refundable)",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.icsil.in/",
-        "official_notification": "https://www.icsil.in/"
-    },
-    {
         "date": "23/12/2623/12/2026",
         "board": "IIT Delhi",
         "title": "Technical Assistant, Administrative Assistant, Junior Technical Officer and Other Posts",
@@ -241,22 +257,6 @@
     },
     {
         "date": "21/12/2621/12/2026",
-        "board": "SSC",
-        "title": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "qualification": "Stenographers Grade C – 320 Posts",
-        "last_date": "Any Graduate",
-        "total_posts": "320",
-        "salary": "Not Available",
-        "age_limit": "Not Available",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://ssc.gov.in/",
-        "official_notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
-    },
-    {
-        "date": "21/12/2621/12/2026",
         "board": "LHMC",
         "title": "Senior Resident (Anaesthesia), Senior Resident (Paediatrics), Senior Resident (Neonatology) and 23 more",
         "qualification": "MBBS/BDS with PG Degree (MD/MS/MDS/DNB) in concerned specialty recognized by NMC/DCI; specific PG subjects listed for Emergency Medicine and TB & Respiratory Diseases; three years tenure of post-graduation completed by Assessment/Interview",
@@ -274,7 +274,7 @@
     {
         "date": "17/12/2617/12/2026",
         "board": "Indian Navy",
-        "title": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
+        "title": "Indian Navy Vacancy 2027 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2027",
         "qualification": "Important: Candidates who have passed Class 12 with the prescribed marks but have not appeared for JEE Main 2026 are not eligible for this entry scheme.",
         "last_date": "12TH",
         "total_posts": "60",
@@ -354,7 +354,7 @@
     {
         "date": "11/12/2611/12/2026",
         "board": "IHBAS",
-        "title": "IHBAS Vacancy 2026 - 38 Professor, Associate Professor and More PostsIHBAS Vacancy 2026",
+        "title": "IHBAS Vacancy 2027 - 38 Professor, Associate Professor and More PostsIHBAS Vacancy 2027",
         "qualification": "Medical faculty need an IMC Act, 1956 medical qualification with MD/MS and/or M.Ch./D.M.; non-medical faculty need a Master Degree and a Doctorate, plus post-wise teaching/research experience. || The full wording of each post's requirement, as printed in the Recruitment Rules attached to the corrigendum, is below.",
         "last_date": "M.Phil/Ph.D, MS/MD, DM, M.Ch",
         "total_posts": "38",
@@ -398,22 +398,6 @@
         "syllabus": "Not Available",
         "official_website": "https://www.esic.gov.in",
         "official_notification": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf"
-    },
-    {
-        "date": "08/12/2608/12/2026",
-        "board": "BPRD",
-        "title": "BPRD Vacancy 2026 - 98 Stenographer, Staff Nurse and More PostsBPRD Vacancy 2026",
-        "qualification": "The notice invites applications from eligible officers for appointment on deputation basis. The official notification does not specify the minimum educational qualification or the experience for each post. It states that the details of the eligibility criteria for each post may be found on the BPR&D website, www.bprd.nic.in, under Administration >> Recruitment. || The eligibility for final selection on deputation shall be decided as per the Recruitment Rules of the respective posts. Candidates should check the official notification and the Recruitment Rules on the BPR&D website for the discipline-specific eligibility of each post.",
-        "last_date": "Other",
-        "total_posts": "98",
-        "salary": "Level 13",
-        "age_limit": "The maximum age limit for appointment by deputation shall not exceed 56 years as on the closing date of receipt of applications. This limit applies to all the posts in the notice. No minimum age and no age relaxation are printed in the notice.",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://bprd.mha.gov.in/",
-        "official_notification": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf"
     },
     {
         "date": "04/12/2604/12/2026",

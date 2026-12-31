@@ -1,6 +1,38 @@
 [
     {
         "date": "31/12/2631/12/2026",
+        "board": "DW & CW & EO, Ananthapuramu",
+        "title": "Anganwadi Worker, Anganwadi Helper",
+        "qualification": "10th class pass; married women who are local residents of the village/hamlet where the Anganwadi centre is located",
+        "last_date": "10TH",
+        "total_posts": "160",
+        "salary": "Rs.11500 per month (honorarium)",
+        "age_limit": "Age relaxation for all posts: SC and ST candidates in SC and ST areas Those who have completed 18 years are eligible if candidates who have completed 21 years are not available (G.O.Ms.No.38, dated 03.11.2008).",
+        "application_fee": "Not Available",
+        "selection_process": "Not Available",
+        "apply_mode": "Offline",
+        "syllabus": "Not Available",
+        "official_website": "https://ananthapuramu.ap.gov.in",
+        "official_notification": "https://cdn.s3waas.gov.in/s333e8075e9970de0cfea955afd4644bb2/uploads/2026/12/17987161974291.pdf"
+    },
+    {
+        "date": "31/12/2631/12/2026",
+        "board": "ECIL",
+        "title": "Electronics Mechanic (EM), Fitter, Electrician, Computer Operator and Programming Assistant (COPA), Mechanic (Refrigeration & Air Conditioning Technician) and other trades (12 trades)",
+        "qualification": "ITI Pass Certificate i.e. NCVT certificate in the respective Trade",
+        "last_date": "ITI",
+        "total_posts": "108",
+        "salary": "Not Available",
+        "age_limit": "The minimum age is 18 years as on 31.12.2026; the upper age limit is 25 years for General, 28 years for OBC and 30 years for SC/ST candidates.",
+        "application_fee": "Not Available",
+        "selection_process": "Candidates are selected based on ITI marks merit. || If the 70% share is not filled with Government ITI students, it will be filled with Private ITI students. || Candidates attend on 19 and 20 January 2027 with the duly filled online application and original documents at the venue given below. || Only the online registered application form will be considered for the walk-in.",
+        "apply_mode": "Online",
+        "syllabus": "Not Available",
+        "official_website": "https://www.ecil.co.in",
+        "official_notification": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf"
+    },
+    {
+        "date": "31/12/2631/12/2026",
         "board": "APPSC",
         "title": "Senior Lecturer DIET, Lecturer SCERT and Lecturer DIET",
         "qualification": "Date of Detailed Notification (07 December 2026)",
@@ -146,7 +178,7 @@
     {
         "date": "28/12/2628/12/2026",
         "board": "NTR District Health Society",
-        "title": "NTR District Health Society Vacancy 2026 - 57 ASHA PostsNTR District Health Society ASHA Vacancy 2026",
+        "title": "NTR District Health Society Vacancy 2027 - 57 ASHA PostsNTR District Health Society ASHA Vacancy 2027",
         "qualification": "ASHA – 57 Posts",
         "last_date": "10TH, 12TH, Intermediate",
         "total_posts": "57",
@@ -162,7 +194,7 @@
     {
         "date": "28/12/2628/12/2026",
         "board": "Kurnool District",
-        "title": "Kurnool District Vacancy 2026 - 45 Main Anganwadi Worker, Anganwadi Helper PostsKurnool District Vacancy 2026",
+        "title": "Kurnool District Vacancy 2027 - 45 Main Anganwadi Worker, Anganwadi Helper PostsKurnool District Vacancy 2027",
         "qualification": "Must have passed 10th class through boards recognised by the Andhra Pradesh State Government",
         "last_date": "10TH, 7th",
         "total_posts": "Kurnool district Anganwadi notice with the centre-wise vacancy lists",
@@ -178,7 +210,7 @@
     {
         "date": "27/12/2627/12/2026",
         "board": "SVIMS",
-        "title": "SVIMS Vacancy 2026 - 76 Assistant Professor, Associate Professor and More PostsSVIMS Vacancy 2026",
+        "title": "SVIMS Vacancy 2027 - 76 Assistant Professor, Associate Professor and More PostsSVIMS Vacancy 2027",
         "qualification": "All three posts need a medical qualification under the IMC Act and M.D, M.S or DNB, while super speciality posts also require D.M, M.Ch or DNB. || The notice does not mention which departments fall under super speciality and which under broad speciality.",
         "last_date": "DNB, M.Ch",
         "total_posts": "76",
@@ -226,7 +258,7 @@
     {
         "date": "11/12/2611/12/2026",
         "board": "NIT Andhra Pradesh",
-        "title": "NIT Andhra Pradesh Vacancy 2026 - 104 Professor, Associate & Assistant Professor PostsNIT Andhra Pradesh Vacancy 2026",
+        "title": "NIT Andhra Pradesh Vacancy 2027 - 104 Professor, Associate & Assistant Professor PostsNIT Andhra Pradesh Vacancy 2027",
         "qualification": "Every post requires a Ph.D.; experience and cumulative essential credit points rise from NIL for Assistant Professor (Grade-II) to 80 for Professor, as per Schedule E of the NIT Statutes.",
         "last_date": "M.Phil/Ph.D",
         "total_posts": "104",

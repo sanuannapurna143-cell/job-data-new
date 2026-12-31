@@ -1,6 +1,22 @@
 [
     {
         "date": "31/12/2631/12/2026",
+        "board": "WBPSC",
+        "title": "Sub-Inspector of Schools",
+        "qualification": "(i) A second class Honours or a second class Master's Degree of a recognized University or its equivalent; (ii) A Bachelor Degree in Teaching or Education from a recognized University or its equivalent",
+        "last_date": "Post Graduate, Graduate",
+        "total_posts": "296",
+        "salary": "The post carries pay Level 14, Rs. 39,900 to Rs. 1,02,800 as per WBS (ROPA) Rules, 2019, and allowances as admissible.",
+        "age_limit": "Not more than 41 years on 01.01.2026, relaxable by 5 years for SC/ST and 3 years for OBC (Non-Creamy Layer) candidates of West Bengal. || The upper age limit is in terms of Finance Department Notification No. 1707-F(P2) dated 16.05.2026 read with Notification No. 2619-F(P2) dated 20.07.2026. Age as recorded only in the Madhyamik or equivalent certificate will be accepted. The provisions of the West Bengal Services (Raising of Age Limit) Rules, 1981 are not applicable.",
+        "application_fee": "Exempted for all categories",
+        "selection_process": "Not Available",
+        "apply_mode": "Online",
+        "syllabus": "Part-I, Group-A (MCQ)Education (as per Syllabus of B.Ed.) 40 marks; General Awareness and Current Affairs 10 marks; Arithmetic (Class-X standard) 20 marks70702 hours (Part-I written examination)",
+        "official_website": "https://psc.wb.gov.in",
+        "official_notification": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement"
+    },
+    {
+        "date": "31/12/2631/12/2026",
         "board": "WBPRB",
         "title": "Rifleman",
         "qualification": "Passed Madhyamik or equivalent Examination from the West Bengal Board of Secondary Education or its equivalent",
@@ -34,7 +50,7 @@
     {
         "date": "30/12/2630/12/2026",
         "board": "CMOH Murshidabad",
-        "title": "CMOH Murshidabad Vacancy 2026 - 131 Pharmacist, Medical Officer and More PostsCMOH Murshidabad Vacancy 2026",
+        "title": "CMOH Murshidabad Vacancy 2027 - 131 Pharmacist, Medical Officer and More PostsCMOH Murshidabad Vacancy 2027",
         "qualification": "Medical Officer posts need MBBS with Medical Council registration; AYUSH posts need BHMS/BAMS/BUMS; Pharmacists need a two-year D-Pharma; Public Health Managers need graduate or master's options with experience.",
         "last_date": "BAMS, BHMS, BUMS, D.Pharm, MBA/PGDM, MBBS",
         "total_posts": "131",
@@ -81,38 +97,6 @@
     },
     {
         "date": "17/12/2617/12/2026",
-        "board": "IOCL",
-        "title": "IOCL Vacancy 2026 - 75 Trade Apprentice and Technician Apprentice PostsIOCL Vacancy 2026",
-        "qualification": "The qualification must be a regular full-time course from a recognised Board/University/Institute, with minimum 50% marks in aggregate (45% for SC/ST and PwBD candidates for the seats reserved for them). || Only the Diploma/Graduation/ITI in the branch or subjects listed against the trade is accepted. No claim of an equivalent qualification is entertained. || Diploma holders under the recognised lateral entry scheme (Class XII (Sc.)/ITI admitted in 2nd year of Diploma) are also eligible if they meet the prescribed percentage on the aggregate of all semesters. || Where CGPA/OGPA or letter grade is awarded, the equivalent aggregate percentage must be entered in the online application, with a conversion certificate at Document Verification. || A B.Sc. candidate may apply for only one of code 101 or 103. Candidates applying for more than one trade/discipline are summarily rejected.",
-        "last_date": "B.Sc, Diploma",
-        "total_posts": "75",
-        "salary": "The notice prints no stipend amount. Training may be extended under certain circumstances under Rule 7 of the Apprentices Rules 1992. No HRA or company accommodation is provided. Apprentices selected against codes 101, 103 and 105 get one pair of safety shoes and a helmet, returnable on completion of training, wherever applicable. Leave allowed: || General leave: 32 days at 8 days per quarter, including medical grounds. || Casual leave: 12 days per calendar year (pro-rata). || Holidays observed in the establishment; leave not availed lapses at the end of apprenticeship. || Apprentices are covered under suitable accident insurance and under the Certified Standing Orders applicable to workmen at the establishment. The Corporation has no obligation to offer employment after apprenticeship, and no apprentice can claim a right to it.",
-        "age_limit": "Minimum 18 years, maximum 24 years as on 30-11-2026 (General/EWS)",
-        "application_fee": "Not Available",
-        "selection_process": "Selection is by merit on the percentage of marks in the prescribed qualification, with no written test, followed by Document Verification and a medical fitness check.",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "http://www.iocl.com/",
-        "official_notification": "http://www.iocl.com/"
-    },
-    {
-        "date": "17/12/2617/12/2026",
-        "board": "DHFWS Jalpaiguri",
-        "title": "DHFWS Jalpaiguri Vacancy 2026 - 38 Pharmacist, Medical Officer and More PostsDHFWS Jalpaiguri Vacancy 2026",
-        "qualification": "Two years Diploma in Pharmacy (D-Pharma) (ALLOPATHIC) from any institute approved by Pharmacy Council of India (PCI) / AICTE; Registration Certificate issued by West Bengal Pharmacy Council.",
-        "last_date": "BAMS, BHMS, BUMS, D.Pharm",
-        "total_posts": "38",
-        "salary": "32000.00 per month",
-        "age_limit": "The upper age limit is 40 years for every DHFWS Jalpaiguri post, counted as on 01/01/2026, with a minimum of 18 or 21 years for some posts.",
-        "application_fee": "No application fees have to be submitted",
-        "selection_process": "Candidates are ranked on a scale of scoring built from academic marks, with a Computer Test for Public Health Manager (NUHM) and Pharmacist (NUHM), followed by document verification. || The notice states that selection will be made as per government norms. Each post has its own scale of scoring:",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://wbhealth.gov.in",
-        "official_notification": "Not Available"
-    },
-    {
-        "date": "17/12/2617/12/2026",
         "board": "RRC ER",
         "title": "Fitter (Howrah Division), Welder (G&E) (Howrah Division), Mech (MV) (Howrah Division) and 57 more",
         "qualification": "10th class or equivalent (under 10+2 system) with minimum 50% marks in aggregate from a recognised Board, and National Trade Certificate in the notified trade issued by NCVT/SCVT",
@@ -130,7 +114,7 @@
     {
         "date": "14/12/2614/12/2026",
         "board": "AIIMS Kalyani",
-        "title": "AIIMS Kalyani Vacancy 2026 - 115 Professor, Associate Professor and More PostsAIIMS Kalyani Vacancy 2026",
+        "title": "AIIMS Kalyani Vacancy 2027 - 115 Professor, Associate Professor and More PostsAIIMS Kalyani Vacancy 2027",
         "qualification": "Applicants need a medical qualification with MD/MS or equivalent, M.Ch./D.M. for super specialty disciplines, or a Master's degree plus Doctorate for non-medical candidates, with post-wise teaching or research experience.",
         "last_date": "M.Ch, M.Phil/Ph.D, MS/MD",
         "total_posts": "115",
@@ -146,7 +130,7 @@
     {
         "date": "12/12/2612/12/2026",
         "board": "ISI",
-        "title": "ISI Vacancy 2026 - 52 Administrative Services Apprentice, Accounts and Audit Apprentice and More PostsISI Vacancy 2026",
+        "title": "ISI Vacancy 2027 - 52 Administrative Services Apprentice, Accounts and Audit Apprentice and More PostsISI Vacancy 2027",
         "qualification": "Only candidates who completed their graduation/diploma in the year 2024, 2025 or 2026 are eligible. The qualification must have been obtained from recognized Universities / Institutions.",
         "last_date": "Diploma, B.Tech/B.E, B.Sc, BCA, CS",
         "total_posts": "52",
@@ -174,21 +158,5 @@
         "syllabus": "Not Available",
         "official_website": "https://www.rrcer.org",
         "official_notification": "https://rrcer.org/Sports%20Notification%202026-27.pdf"
-    },
-    {
-        "date": "02/12/2602/12/2026",
-        "board": "WBSEDCL",
-        "title": "WBSEDCL Vacancy 2026 - 37 Security Supervisor, Security Officer and More PostsWBSEDCL Vacancy 2026",
-        "qualification": "Security Supervisor, Security Officer and More – 37 Posts",
-        "last_date": "Graduate, Retired Staff",
-        "total_posts": "37",
-        "salary": "Rs. 58,000/- or Rs. 50,000/-",
-        "age_limit": "Varies by post (as on 01.01.2026)",
-        "application_fee": "Not Available",
-        "selection_process": "Not Available",
-        "apply_mode": "Online",
-        "syllabus": "Not Available",
-        "official_website": "https://www.wbsedcl.in",
-        "official_notification": "/cdn-cgi/l/email-protection"
     }
 ]
